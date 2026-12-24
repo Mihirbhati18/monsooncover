@@ -1223,7 +1223,7 @@ Anything beyond this definition is optional until the core is reliable.
 
 ---
 
-## 26. Frozen summary for future Codex sessions
+## 26. Frozen summary for future sessions
 
 MonsoonCover is a modular-monolith hackathon MVP for evidence-gated, loan-linked parametric climate protection. It uses public policy structures and verified historical climate data where possible, synthetic borrowers and sandbox lender/insurer systems where access is unavailable, and strict `REAL`/`DERIVED`/`SIMULATED` labelling everywhere. The platform assesses climate exposure, matches and snapshots insurer-defined terms, monitors authorized data, detects only trigger candidates, sends them to an insurer sandbox for an independent decision, orchestrates a simulated payout to a lender sandbox, reconciles both sides, and preserves an auditable correlation-linked trail. It never acts as lender or insurer, never uses AI to approve claims, never implies partnerships, and must remain reproducible, idempotent, explainable, secure, and offline-demo capable.
 
