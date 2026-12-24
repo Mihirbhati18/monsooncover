@@ -1,0 +1,15 @@
+event_id,city,start_local,end_local,main_cause,description,source_url
+SURAT-2006,Surat,2006-08-07,2006-08-10,DAM_RELEASE,Most of the city flooded after large releases from Ukai dam,https://en.wikipedia.org/wiki/2006_Surat_flood
+SURAT-2013,Surat,2013-09-23,2013-09-24,DAM_RELEASE,Water released from Ukai dam entered parts of the city,https://www.mapsofindia.com/surat/flood.html
+MUMBAI-2005,Mumbai,2005-07-26,2005-07-27,LOCAL_RAIN,944 mm in 24 hours at the Santacruz gauge,https://nidm.gov.in/journal/PDF/Journal/Journal20092/Journal20092b.pdf
+MUMBAI-2017,Mumbai,2017-08-29,2017-08-30,LOCAL_RAIN,331.4 mm in a day at the Santacruz gauge,https://en.wikipedia.org/wiki/2017_Mumbai_flood
+MUMBAI-2019,Mumbai,2019-07-01,2019-07-02,LOCAL_RAIN,375.2 mm in 24 hours at the Santacruz gauge,https://reliefweb.int/report/india/india-severe-weather-update-imd-noaa-reliefweb-media-echo-daily-flash-5-july-2019
+CHENNAI-2005,Chennai,2005-10-27,2005-10-28,LOCAL_RAIN,400 mm in 24 hours listed for 27 October 2005,https://nidm.gov.in/journal/PDF/Journal/Journal20091/Journal20091d.pdf
+CHENNAI-2015,Chennai,2015-12-01,2015-12-02,LOCAL_RAIN,490 mm in 24 hours at Tambaram,https://en.wikipedia.org/wiki/2015_South_India_floods
+CHENNAI-2021,Chennai,2021-11-06,2021-11-07,LOCAL_RAIN,About 215 mm in 24 hours at Nungambakkam,https://www.thenewsminute.com/tamil-nadu/chennai-sees-highest-single-day-rainfall-2015-floods-157323
+CHENNAI-2023,Chennai,2023-12-03,2023-12-04,LOCAL_RAIN,Cyclone Michaung; 390 mm at Nungambakkam by 4 December,https://en.wikipedia.org/wiki/Cyclone_Michaung
+HYDERABAD-2000,Hyderabad,2000-08-23,2000-08-24,LOCAL_RAIN,241.5 mm at Begumpet,https://en.wikipedia.org/wiki/2000_Hyderabad_floods
+HYDERABAD-2016,Hyderabad,2016-09-21,2016-09-23,LOCAL_RAIN,Army deployed after colonies in the north-west flooded,https://www.tribuneindia.com/news/archive/nation/army-deployed-in-rain-hit-areas-of-hyderabad-300137
+HYDERABAD-2020,Hyderabad,2020-10-13,2020-10-14,LOCAL_RAIN,192 mm in the city and over 300 mm at one gauge,https://en.wikipedia.org/wiki/2020_Hyderabad_floods
+KOCHI-2018,Kochi,2018-08-14,2018-08-17,RAIN_AND_DAM,Periyar flooding; Kochi airport shut from 14 August,https://en.wikipedia.org/wiki/2018_Kerala_floods
+KOCHI-2019,Kochi,2019-08-08,2019-08-10,LOCAL_RAIN,Periyar rose and Kochi airport closed,https://www.thenewsminute.com/kerala/kerala-floods-kochi-cial-airport-shut-till-900-am-friday-106894

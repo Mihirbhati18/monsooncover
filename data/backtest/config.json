@@ -1,0 +1,15 @@
+{
+  "calibration_years": [2000, 2012],
+  "test_years": [2013, 2025],
+  "window_days": 2,
+  "return_period_years": 5,
+  "near_trigger_fraction": "0.8",
+  "match_tolerance_days": 1,
+  "cities": {
+    "Surat": {"latitude": "21.1702", "longitude": "72.8311", "season": ["06-01", "10-31"]},
+    "Mumbai": {"latitude": "19.0760", "longitude": "72.8777", "season": ["06-01", "10-31"]},
+    "Chennai": {"latitude": "13.0827", "longitude": "80.2707", "season": ["10-01", "12-31"]},
+    "Hyderabad": {"latitude": "17.3850", "longitude": "78.4867", "season": ["06-01", "10-31"]},
+    "Kochi": {"latitude": "9.9312", "longitude": "76.2673", "season": ["06-01", "10-31"]}
+  }
+}
