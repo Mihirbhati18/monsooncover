@@ -1,0 +1,792 @@
+{
+  "source": "imd",
+  "test_years": [
+    2013,
+    2024
+  ],
+  "designed_return_period_years": 5,
+  "scopes": {
+    "All cities": [
+      {
+        "return_period_years": 2,
+        "strikes_mm": {
+          "Surat": "202.7",
+          "Mumbai": "359.3",
+          "Chennai": "160.7",
+          "Hyderabad": "101.4",
+          "Kochi": "189.1"
+        },
+        "seasons": 60,
+        "seasons_paid": 27,
+        "floods": 10,
+        "floods_caught": 9,
+        "payouts_without_listed_flood": 18
+      },
+      {
+        "return_period_years": 3,
+        "strikes_mm": {
+          "Surat": "235.0",
+          "Mumbai": "393.2",
+          "Chennai": "200.0",
+          "Hyderabad": "116.3",
+          "Kochi": "209.1"
+        },
+        "seasons": 60,
+        "seasons_paid": 19,
+        "floods": 10,
+        "floods_caught": 8,
+        "payouts_without_listed_flood": 10
+      },
+      {
+        "return_period_years": 4,
+        "strikes_mm": {
+          "Surat": "242.8",
+          "Mumbai": "406.2",
+          "Chennai": "218.3",
+          "Hyderabad": "132.1",
+          "Kochi": "215.2"
+        },
+        "seasons": 60,
+        "seasons_paid": 15,
+        "floods": 10,
+        "floods_caught": 7,
+        "payouts_without_listed_flood": 7
+      },
+      {
+        "return_period_years": 5,
+        "strikes_mm": {
+          "Surat": "247.3",
+          "Mumbai": "407.9",
+          "Chennai": "224.2",
+          "Hyderabad": "138.5",
+          "Kochi": "215.2"
+        },
+        "seasons": 60,
+        "seasons_paid": 14,
+        "floods": 10,
+        "floods_caught": 7,
+        "payouts_without_listed_flood": 6
+      },
+      {
+        "return_period_years": 6,
+        "strikes_mm": {
+          "Surat": "250.3",
+          "Mumbai": "409.0",
+          "Chennai": "228.1",
+          "Hyderabad": "142.7",
+          "Kochi": "215.2"
+        },
+        "seasons": 60,
+        "seasons_paid": 11,
+        "floods": 10,
+        "floods_caught": 7,
+        "payouts_without_listed_flood": 3
+      },
+      {
+        "return_period_years": 7,
+        "strikes_mm": {
+          "Surat": "270.5",
+          "Mumbai": "419.5",
+          "Chennai": "258.2",
+          "Hyderabad": "164.7",
+          "Kochi": "219.0"
+        },
+        "seasons": 60,
+        "seasons_paid": 8,
+        "floods": 10,
+        "floods_caught": 7,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 8,
+        "strikes_mm": {
+          "Surat": "285.7",
+          "Mumbai": "427.4",
+          "Chennai": "280.8",
+          "Hyderabad": "181.2",
+          "Kochi": "221.8"
+        },
+        "seasons": 60,
+        "seasons_paid": 7,
+        "floods": 10,
+        "floods_caught": 6,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 9,
+        "strikes_mm": {
+          "Surat": "297.5",
+          "Mumbai": "433.5",
+          "Chennai": "298.3",
+          "Hyderabad": "194.0",
+          "Kochi": "224.1"
+        },
+        "seasons": 60,
+        "seasons_paid": 7,
+        "floods": 10,
+        "floods_caught": 6,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 10,
+        "strikes_mm": {
+          "Surat": "306.9",
+          "Mumbai": "438.4",
+          "Chennai": "312.3",
+          "Hyderabad": "204.2",
+          "Kochi": "225.8"
+        },
+        "seasons": 60,
+        "seasons_paid": 7,
+        "floods": 10,
+        "floods_caught": 5,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 11,
+        "strikes_mm": {
+          "Surat": "314.7",
+          "Mumbai": "442.4",
+          "Chennai": "323.8",
+          "Hyderabad": "212.6",
+          "Kochi": "227.3"
+        },
+        "seasons": 60,
+        "seasons_paid": 7,
+        "floods": 10,
+        "floods_caught": 5,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 12,
+        "strikes_mm": {
+          "Surat": "321.1",
+          "Mumbai": "445.7",
+          "Chennai": "333.4",
+          "Hyderabad": "219.6",
+          "Kochi": "228.5"
+        },
+        "seasons": 60,
+        "seasons_paid": 7,
+        "floods": 10,
+        "floods_caught": 5,
+        "payouts_without_listed_flood": 1
+      }
+    ],
+    "Surat": [
+      {
+        "return_period_years": 2,
+        "strikes_mm": {
+          "Surat": "202.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 5,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 4
+      },
+      {
+        "return_period_years": 3,
+        "strikes_mm": {
+          "Surat": "235.0"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 4,
+        "strikes_mm": {
+          "Surat": "242.8"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 5,
+        "strikes_mm": {
+          "Surat": "247.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 6,
+        "strikes_mm": {
+          "Surat": "250.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 7,
+        "strikes_mm": {
+          "Surat": "270.5"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 8,
+        "strikes_mm": {
+          "Surat": "285.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 9,
+        "strikes_mm": {
+          "Surat": "297.5"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 10,
+        "strikes_mm": {
+          "Surat": "306.9"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 11,
+        "strikes_mm": {
+          "Surat": "314.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 12,
+        "strikes_mm": {
+          "Surat": "321.1"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 1,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      }
+    ],
+    "Mumbai": [
+      {
+        "return_period_years": 2,
+        "strikes_mm": {
+          "Mumbai": "359.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 5,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 4
+      },
+      {
+        "return_period_years": 3,
+        "strikes_mm": {
+          "Mumbai": "393.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 4,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 3
+      },
+      {
+        "return_period_years": 4,
+        "strikes_mm": {
+          "Mumbai": "406.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 5,
+        "strikes_mm": {
+          "Mumbai": "407.9"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 6,
+        "strikes_mm": {
+          "Mumbai": "409.0"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 7,
+        "strikes_mm": {
+          "Mumbai": "419.5"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 8,
+        "strikes_mm": {
+          "Mumbai": "427.4"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 9,
+        "strikes_mm": {
+          "Mumbai": "433.5"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 10,
+        "strikes_mm": {
+          "Mumbai": "438.4"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 0,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 11,
+        "strikes_mm": {
+          "Mumbai": "442.4"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 0,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 12,
+        "strikes_mm": {
+          "Mumbai": "445.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 0,
+        "payouts_without_listed_flood": 1
+      }
+    ],
+    "Chennai": [
+      {
+        "return_period_years": 2,
+        "strikes_mm": {
+          "Chennai": "160.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 7,
+        "floods": 3,
+        "floods_caught": 3,
+        "payouts_without_listed_flood": 4
+      },
+      {
+        "return_period_years": 3,
+        "strikes_mm": {
+          "Chennai": "200.0"
+        },
+        "seasons": 12,
+        "seasons_paid": 6,
+        "floods": 3,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 3
+      },
+      {
+        "return_period_years": 4,
+        "strikes_mm": {
+          "Chennai": "218.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 5,
+        "floods": 3,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 5,
+        "strikes_mm": {
+          "Chennai": "224.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 5,
+        "floods": 3,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 6,
+        "strikes_mm": {
+          "Chennai": "228.1"
+        },
+        "seasons": 12,
+        "seasons_paid": 4,
+        "floods": 3,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 7,
+        "strikes_mm": {
+          "Chennai": "258.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 3,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 8,
+        "strikes_mm": {
+          "Chennai": "280.8"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 3,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 9,
+        "strikes_mm": {
+          "Chennai": "298.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 3,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 10,
+        "strikes_mm": {
+          "Chennai": "312.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 3,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 11,
+        "strikes_mm": {
+          "Chennai": "323.8"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 3,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 12,
+        "strikes_mm": {
+          "Chennai": "333.4"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 3,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      }
+    ],
+    "Hyderabad": [
+      {
+        "return_period_years": 2,
+        "strikes_mm": {
+          "Hyderabad": "101.4"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 3,
+        "strikes_mm": {
+          "Hyderabad": "116.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 4,
+        "strikes_mm": {
+          "Hyderabad": "132.1"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 5,
+        "strikes_mm": {
+          "Hyderabad": "138.5"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 6,
+        "strikes_mm": {
+          "Hyderabad": "142.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 7,
+        "strikes_mm": {
+          "Hyderabad": "164.7"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 8,
+        "strikes_mm": {
+          "Hyderabad": "181.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 9,
+        "strikes_mm": {
+          "Hyderabad": "194.0"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 10,
+        "strikes_mm": {
+          "Hyderabad": "204.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 11,
+        "strikes_mm": {
+          "Hyderabad": "212.6"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 12,
+        "strikes_mm": {
+          "Hyderabad": "219.6"
+        },
+        "seasons": 12,
+        "seasons_paid": 1,
+        "floods": 2,
+        "floods_caught": 1,
+        "payouts_without_listed_flood": 0
+      }
+    ],
+    "Kochi": [
+      {
+        "return_period_years": 2,
+        "strikes_mm": {
+          "Kochi": "189.1"
+        },
+        "seasons": 12,
+        "seasons_paid": 7,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 5
+      },
+      {
+        "return_period_years": 3,
+        "strikes_mm": {
+          "Kochi": "209.1"
+        },
+        "seasons": 12,
+        "seasons_paid": 4,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 2
+      },
+      {
+        "return_period_years": 4,
+        "strikes_mm": {
+          "Kochi": "215.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 5,
+        "strikes_mm": {
+          "Kochi": "215.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 6,
+        "strikes_mm": {
+          "Kochi": "215.2"
+        },
+        "seasons": 12,
+        "seasons_paid": 3,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 1
+      },
+      {
+        "return_period_years": 7,
+        "strikes_mm": {
+          "Kochi": "219.0"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 8,
+        "strikes_mm": {
+          "Kochi": "221.8"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 9,
+        "strikes_mm": {
+          "Kochi": "224.1"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 10,
+        "strikes_mm": {
+          "Kochi": "225.8"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 11,
+        "strikes_mm": {
+          "Kochi": "227.3"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      },
+      {
+        "return_period_years": 12,
+        "strikes_mm": {
+          "Kochi": "228.5"
+        },
+        "seasons": 12,
+        "seasons_paid": 2,
+        "floods": 2,
+        "floods_caught": 2,
+        "payouts_without_listed_flood": 0
+      }
+    ]
+  }
+}
