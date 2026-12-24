@@ -88,3 +88,50 @@ These rules were committed before the gauge data was downloaded.
 - **Same years for both:** IMD data ends in 2024, so both sources are scored on 2013 to 2024.
 - **Dates:** IMD's daily total covers the 24 hours to 8:30 am on the stated date, so rain can appear a day late. Dates are not shifted; the existing one-day tolerance covers it.
 - **Data sharing:** IMD does not allow commercial reproduction without permission, so its rainfall files are not in this repo and are not covered by the MIT license. The repo has a download script and checksums instead.
+
+**Chennai grid cell:** the nearest cell (13.00N, 80.25E) is over the sea and has no data, so the next nearest (13.25N, 80.25E) is used. It was chosen by checking for missing values only.
+
+## Gauge results (2013 to 2024)
+
+| Measure | Weather model (ERA5) | Gauge-based (IMD) |
+|---|---|---|
+| Listed floods caught | 5 of 10 | **7 of 10** |
+| Seasons that paid (design: about 12 of 60) | 21 | **14** |
+| Paid seasons with no listed flood | 13 | **6** |
+
+| Flood | ERA5 rain / strike | ERA5 | IMD rain / strike | IMD |
+|---|---|---|---|---|
+| Surat 2013 | 360.5 / 226.9 | Caught | 358.5 / 247.3 | Caught |
+| Mumbai 2017 | 282.4 / 202.8 | Caught | 219.9 / 407.9 | **Missed** |
+| Mumbai 2019 | 86.8 / 202.8 | Missed | 437.8 / 407.9 | Caught |
+| Chennai 2015 | 106.7 / 147.6 | Missed | 401.6 / 224.2 | Caught |
+| Chennai 2021 | 62.4 / 147.6 | Missed | 191.3 / 224.2 | **Missed** |
+| Chennai 2023 | 258.2 / 147.6 | Caught | 273.3 / 224.2 | Caught |
+| Hyderabad 2016 | 64.0 / 88.6 | Missed | 125.9 / 138.5 | **Missed** |
+| Hyderabad 2020 | 139.8 / 88.6 | Caught | 220.0 / 138.5 | Caught |
+| Kochi 2018 | 196.2 / 143.9 | Caught | 290.6 / 215.2 | Caught |
+| Kochi 2019 | 97.0 / 143.9 | Missed | 232.0 / 215.2 | Caught |
+
+Rain is the wettest two days around the flood, in mm. In the calibration years IMD caught 3 of 4 floods and ERA5 caught 1 of 4.
+
+**Effect of the settings, IMD data:**
+
+| Setting changed | Floods caught | Seasons paid | Paid with no listed flood |
+|---|---|---|---|
+| Main result (2 days, 1-in-5) | 7 of 10 | 14 | 6 |
+| 1-in-3 strike | 8 of 10 | 19 | 10 |
+| 1-in-10 strike | 5 of 10 | 7 | 1 |
+| 1-day window | 6 of 10 | 11 | 3 |
+| 3-day window | 8 of 10 | 17 | 9 |
+| 5-day window | 7 of 10 | 15 | 8 |
+
+## What the second test shows
+
+- **Better rainfall data helped more than any setting did.** With ERA5, every setting tried caught 5 of 10. With gauge data the settings matter: a lower strike catches more floods and pays more often without one.
+- **The payout rate is close to the design** with IMD: 14 of 60 seasons, against about 12 expected.
+- **Basis risk remains.** Two of the three misses came close to the strike (Hyderabad 2016 and Chennai 2021). Mumbai 2017 did not: the Santacruz gauge recorded 331.4 mm in a day, but the grid cell shows 219.9 mm over two days.
+- **The sample is small.** Two more floods out of ten is encouraging, not proof. The main result stays at the settings chosen in advance, even though two variations scored 8 of 10.
+
+To reproduce: `python -m scripts.fetch_imd_rainfall` (about 640 MB of downloads, keeps under 2 MB), then `python -m scripts.run_gauge_backtest`.
+
+Reference: Pai D.S. et al. (2014), Development of a new high spatial resolution (0.25° × 0.25°) long period (1901-2010) daily gridded rainfall data set over India, MAUSAM 65(1), 1-18.
