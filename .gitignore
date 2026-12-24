@@ -46,3 +46,6 @@ temp/
 # OneDrive conflict artifacts
 *Conflicted copy*
 
+
+# IMD rainfall: not redistributed, see docs/BACKTEST.md
+data/local/

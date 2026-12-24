@@ -78,3 +78,13 @@ python -m scripts.run_backtest      # offline, uses the checksummed data
 ```
 
 `python -m scripts.fetch_rainfall` rebuilds the dataset from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Contains modified Copernicus Climate Change Service information.
+
+# Second test: gauge-based rainfall
+
+These rules were committed before the gauge data was downloaded.
+
+- **Data:** India Meteorological Department (IMD) daily gridded rainfall, 0.25 degree, built from rain-gauge records ([Pai et al., 2014](https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html)). One grid cell per city, the one nearest the city's coordinates. If that cell has no data because it is over the sea, the nearest cell with data is used and named here.
+- **Same method:** same flood list, cover periods, two-day window, one-in-five-year strike set from 2000 to 2012, and scoring as the first test.
+- **Same years for both:** IMD data ends in 2024, so both sources are scored on 2013 to 2024.
+- **Dates:** IMD's daily total covers the 24 hours to 8:30 am on the stated date, so rain can appear a day late. Dates are not shifted; the existing one-day tolerance covers it.
+- **Data sharing:** IMD does not allow commercial reproduction without permission, so its rainfall files are not in this repo and are not covered by the MIT license. The repo has a download script and checksums instead.
