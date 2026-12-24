@@ -250,6 +250,15 @@ This section explains every feature after work begins: what was added, why it ex
 **Related repository:** commits `42f21fb` and `12a9461` on `main`.  
 **Last updated by:** Mihirbhati18 — 2026-09-03.
 
+### Feature: Pricing estimate
+
+**Status:** `IMPLEMENTED`  
+**Added by:** Mihirbhati18  
+**Date:** 2026-12-25  
+**Purpose:** Show the trade-off between premium, floods caught and payouts with no listed flood.  
+**Business boundaries:** Spec §8.4 excludes actuarial pricing and §7.1 stops the Risk Engine setting a price. This is a separate, read-only estimate that is labelled as not a quote and never changes a policy, loan or claim.  
+**Related files:** `docs/PRICING.md`, `backend/app/modules/pricing/`, `frontend/src/routes/PricingPage.tsx`.
+
 ## General notes
 
 Add short facts, reminders and project information here when they do not require a full decision or feature record.

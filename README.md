@@ -15,6 +15,7 @@ The core idea is **evidence-gated**: nothing is auto-paid. Every number shown in
 - **Trigger detection**: replays a historical rainfall event and checks it against the policy strike (for example 184 mm against a 160 mm strike) with a full calculation trace.
 - **Insurer review**: role-based sandbox where only the insurer can approve or reject a trigger. The server refuses the action for any other role.
 - **Reconciliation**: three ordered steps that the server enforces even if the UI is bypassed, ending with lender and insurer amounts matched.
+- **Pricing estimate**: a slider shows how the payout threshold changes the estimated premium, floods caught and payouts with no listed flood. It uses the backtest below and is [not a quote](./docs/PRICING.md).
 - **Audit trail**: every action is linked by a correlation ID, with idempotent replays so a repeated request can't double-post.
 
 ## Does the trigger work? Backtest on real rainfall history
@@ -36,7 +37,7 @@ I ran the trigger engine on daily rainfall for five Indian cities, using two dat
 | Backend | Python, FastAPI, SQLAlchemy, Alembic, Pydantic, JWT auth |
 | Database | SQLite for local runs, PostgreSQL 17 verified |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Leaflet |
-| Tests | pytest (171 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (65 frontend tests), GitHub Actions CI |
+| Tests | pytest (185 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (73 frontend tests), GitHub Actions CI |
 
 ## Run it locally
 
@@ -61,7 +62,7 @@ npm run dev                   # http://localhost:5173
 
 ## Honest limits
 
-- The rainfall in the **demo app** is synthetic, generated for this project, and the UI labels it `SIMULATED`. The backtest uses real-world data and is not in the app yet.
+- The rainfall in the **demo app** is synthetic, generated for this project, and the UI labels it `SIMULATED`. The backtest and the Pricing page use real-world rainfall data.
 - 10 of 13 settlement-critical fields are simulated because no real insurer term sheet was available. [`evidence/sources.md`](./evidence/sources.md) records which ones and why.
 - MonsoonCover is a prototype. It is not a lender, insurer or payment service, and no lender or insurer named in the demo is a partner.
 
