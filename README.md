@@ -9,6 +9,8 @@ Small businesses in India often take working-capital loans right before the mons
 
 The core idea is **evidence-gated**: nothing is auto-paid. Every number shown in the UI traces back to a registered dataset and a calculation trace, and every decision is recorded against the person who made it.
 
+![Pricing page: a slider sets the payout threshold and shows the estimated premium, floods caught and payouts with no listed flood](./docs/images/pricing.jpg)
+
 ## What it does
 
 - **Climate risk assessment**: computes a borrower's exposure from a registered rainfall dataset and shows the methodology beside the result. Policy eligibility runs in a separate engine that never reads exposure.
@@ -37,9 +39,19 @@ I ran the trigger engine on daily rainfall for five Indian cities, using two dat
 | Backend | Python, FastAPI, SQLAlchemy, Alembic, Pydantic, JWT auth |
 | Database | SQLite for local runs, PostgreSQL 17 verified |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Leaflet |
-| Tests | pytest (185 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (73 frontend tests), GitHub Actions CI |
+| Tests | pytest (199 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (77 frontend tests), GitHub Actions CI |
 
-## Run it locally
+## Run it with Docker
+
+```bash
+docker compose up --build     # http://localhost:8080
+```
+
+Click a demo account to sign in. Hosting notes: [`docs/DEPLOY.md`](./docs/DEPLOY.md).
+
+![Events page: a rainfall event crosses the threshold and is sent for insurer review](./docs/images/trigger.jpg)
+
+## Run it without Docker
 
 Full walkthrough with demo accounts: [`RUN_DEMO.md`](./RUN_DEMO.md).
 
