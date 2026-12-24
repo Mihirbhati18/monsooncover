@@ -20,7 +20,7 @@ from app.models.trigger import CalculationTrace, TriggerEvaluation
 from app.models.user import Role, User
 from app.modules.audit.service import record_audit_event
 from app.modules.auth.deps import require_role
-from app.modules.trigger_engine.engine import TriggerRuleError, evaluate
+from app.modules.trigger_engine.engine import ManualReviewRequired, evaluate
 from app.schemas.workflow import (
     DryRunRequest,
     DryRunResult,
@@ -83,7 +83,7 @@ def run_historical_replay(
         result = evaluate(
             snapshot_reference=snapshot.snapshot_reference, trigger_rule=rule, observations=observations
         )
-    except TriggerRuleError as error:
+    except ManualReviewRequired as error:
         raise HTTPException(status_code=status.HTTP_422_UNPROCESSABLE_ENTITY, detail=str(error)) from error
 
     existing = db.scalar(
@@ -188,7 +188,7 @@ def run_dry_run(
             trigger_rule=proposed_rule,
             observations=observations,
         )
-    except TriggerRuleError as error:
+    except ManualReviewRequired as error:
         raise HTTPException(status_code=status.HTTP_422_UNPROCESSABLE_ENTITY, detail=str(error)) from error
 
     screening = next(step for step in result.steps if step["step"] == "observations_screened")

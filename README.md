@@ -24,7 +24,7 @@ The core idea is **evidence-gated**: nothing is auto-paid. Every number shown in
 | Backend | Python, FastAPI, SQLAlchemy, Alembic, Pydantic, JWT auth |
 | Database | SQLite for local runs, PostgreSQL 17 verified |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Leaflet |
-| Tests | pytest (143 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (65 frontend tests), GitHub Actions CI |
+| Tests | pytest (158 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (65 frontend tests), GitHub Actions CI |
 
 ## Run it locally
 

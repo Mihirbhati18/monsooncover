@@ -61,6 +61,7 @@ RULE = {
     "risk_period_end_local": "2026-09-30",
     "event_window_start_local": "2026-08-27",
     "event_window_end_local": "2026-08-28",
+    "observation_frequency": "DAILY",
     "policy_timezone": "Asia/Kolkata",
     "required_provider": "HistoricalCSVProvider",
 }
