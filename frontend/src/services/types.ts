@@ -276,3 +276,27 @@ export type AuditEvent = {
   reason: string | null
   classification: DataClassification
 }
+
+export type PricedPoint = {
+  return_period_years: number
+  strikes_mm: Record<string, string>
+  seasons: number
+  seasons_paid: number
+  floods: number
+  floods_caught: number
+  payouts_without_listed_flood: number
+  expected_payout: string
+  premium: string
+  premium_low: string
+  premium_high: string
+}
+
+export type PricingCurve = {
+  scope: string
+  available_scopes: string[]
+  test_years: number[]
+  designed_return_period_years: number
+  sum_insured: string
+  loading: string
+  points: PricedPoint[]
+}

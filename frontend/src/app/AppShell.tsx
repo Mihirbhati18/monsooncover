@@ -7,7 +7,7 @@ const lenderNavigation = [
   { label: 'Overview', path: '/', marker: '01' }, { label: 'Portfolio', path: '/portfolio', marker: '02' },
   { label: 'Climate Risk', path: '/climate-risk', marker: '03' }, { label: 'Policies', path: '/policies', marker: '04' },
   { label: 'Events & Triggers', path: '/events-triggers', marker: '05' }, { label: 'Reconciliation', path: '/reconciliation', marker: '06' },
-  { label: 'Evidence & Audit', path: '/evidence-audit', marker: '07' },
+  { label: 'Evidence & Audit', path: '/evidence-audit', marker: '07' }, { label: 'Pricing', path: '/pricing', marker: '08' },
 ]
 const roleNavigation: Record<WorkspaceRole, typeof lenderNavigation> = {
   lender: lenderNavigation,
