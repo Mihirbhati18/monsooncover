@@ -1,5 +1,8 @@
 # MonsoonCover
 
+[![CI](https://github.com/Mihirbhati18/monsooncover/actions/workflows/ci.yml/badge.svg)](https://github.com/Mihirbhati18/monsooncover/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 Climate-risk infrastructure for MSME lending. Built for the Innovation Unbound Hackathon.
 
 Small businesses in India often take working-capital loans right before the monsoon, and a bad rainfall season can wipe out their ability to repay. MonsoonCover links a loan to a **parametric climate policy**: if a measured rainfall event crosses a contractual threshold, the platform raises a trigger, sends an evidence packet to the insurer for review, and reconciles the payout against the loan.
@@ -21,7 +24,7 @@ The core idea is **evidence-gated**: nothing is auto-paid. Every number shown in
 | Backend | Python, FastAPI, SQLAlchemy, Alembic, Pydantic, JWT auth |
 | Database | SQLite for local runs, PostgreSQL 17 verified |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Leaflet |
-| Tests | pytest (130+ backend tests), Vitest + Testing Library (60 frontend tests) |
+| Tests | pytest (143 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (65 frontend tests), GitHub Actions CI |
 
 ## Run it locally
 
@@ -59,3 +62,7 @@ npm run dev                   # http://localhost:5173
 ## Author
 
 Built by **Mihir Bhati** ([@Mihirbhati18](https://github.com/Mihirbhati18)).
+
+## License
+
+[MIT](./LICENSE)
