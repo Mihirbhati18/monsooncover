@@ -17,17 +17,17 @@ The core idea is **evidence-gated**: nothing is auto-paid. Every number shown in
 - **Reconciliation**: three ordered steps that the server enforces even if the UI is bypassed, ending with lender and insurer amounts matched.
 - **Audit trail**: every action is linked by a correlation ID, with idempotent replays so a repeated request can't double-post.
 
-## Does the trigger work? A 26-year backtest
+## Does the trigger work? Backtest on real rainfall history
 
-I ran the trigger engine on daily rainfall for five Indian cities. Payout thresholds were set from 2000 to 2012, then tested on 2013 to 2025. The method and flood list were committed before the full dataset was downloaded.
+I ran the trigger engine on daily rainfall for five Indian cities, using two data sources. Payout thresholds were set from 2000 to 2012, then tested on 2013 to 2024. For each source, the rules were committed before its full dataset was downloaded.
 
-| Test years, 2013 to 2025 | Result |
-|---|---|
-| Documented floods caught | **5 of 10** |
-| Seasons that paid | 22 of 65 |
-| Paid seasons with no listed flood | 14 of 22 |
+| Test years, 2013 to 2024 | Weather model (ERA5) | Rain gauges (IMD grid) |
+|---|---|---|
+| Documented floods caught | 5 of 10 | **7 of 10** |
+| Seasons that paid, of 60 | 21 | **14** |
+| Paid seasons with no listed flood | 13 | **6** |
 
-**What I learned:** the rainfall source matters more than the settings. This data comes from a weather model (ERA5), not rain gauges, and it smooths out the sudden local storms that flood cities. On 26 July 2005 Mumbai's gauge recorded 944 mm; the model shows 69.6 mm. This gap between the index and the real loss is called **basis risk**. Method, every miss and limits: [`docs/BACKTEST.md`](./docs/BACKTEST.md).
+**What I learned:** the choice of rainfall data mattered more than tuning the rule. On 26 July 2005 a Mumbai gauge recorded 944 mm while the weather model shows 69.6 mm. Even with gauges, the trigger missed three floods. This gap between the index and the real loss is called **basis risk**, and it is the main problem with this kind of insurance. Ten floods is a small sample. Method, every miss and limits: [`docs/BACKTEST.md`](./docs/BACKTEST.md).
 
 ## Tech stack
 
@@ -36,7 +36,7 @@ I ran the trigger engine on daily rainfall for five Indian cities. Payout thresh
 | Backend | Python, FastAPI, SQLAlchemy, Alembic, Pydantic, JWT auth |
 | Database | SQLite for local runs, PostgreSQL 17 verified |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Leaflet |
-| Tests | pytest (168 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (65 frontend tests), GitHub Actions CI |
+| Tests | pytest (171 backend tests, run on SQLite and PostgreSQL), Vitest + Testing Library (65 frontend tests), GitHub Actions CI |
 
 ## Run it locally
 
@@ -61,7 +61,7 @@ npm run dev                   # http://localhost:5173
 
 ## Honest limits
 
-- The rainfall in the **demo app** is synthetic, generated for this project, and the UI labels it `SIMULATED`. The backtest uses real-world ERA5 data and is not in the app yet.
+- The rainfall in the **demo app** is synthetic, generated for this project, and the UI labels it `SIMULATED`. The backtest uses real-world data and is not in the app yet.
 - 10 of 13 settlement-critical fields are simulated because no real insurer term sheet was available. [`evidence/sources.md`](./evidence/sources.md) records which ones and why.
 - MonsoonCover is a prototype. It is not a lender, insurer or payment service, and no lender or insurer named in the demo is a partner.
 
@@ -77,4 +77,4 @@ Built by **Mihir Bhati** ([@Mihirbhati18](https://github.com/Mihirbhati18)).
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) for the code. Rainfall data keeps its own terms: ERA5 via Open-Meteo is CC BY 4.0, and IMD data is not included in this repo.
