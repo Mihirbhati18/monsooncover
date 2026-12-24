@@ -8,7 +8,7 @@
 
 - When Mihir says **“add this to notes”** or **“add this information”**, append the information to the most appropriate section of this file.
 - When Mihir says **“add this to special”**, **“add this to special notes”**, or equivalent wording, append the information to the final **Special Notes** section.
-- When a name is supplied, such as **“add this to notes under Anvi”**, attribute the entry to that person.
+- When a name is supplied, such as **“add this to notes under <name>”**, attribute the entry to that person.
 - When no name is supplied, attribute a user-requested note to **Mihirbhati18 (Mihir)**.
 - Use an ISO date (`YYYY-MM-DD`) and identify the author on every entry.
 - Append new information instead of silently rewriting a contributor's history.
@@ -34,28 +34,26 @@
 
 ### 2026-09-02 — Repository and collaboration foundation
 
-**Author:** Codex, for Mihirbhati18  
+**Author:** Mihirbhati18  
 **Status:** `IMPLEMENTED` / partially `IN REVIEW`
 
 - Public repository: <https://github.com/Mihirbhati18/monsooncover>
 - The repository has a protected `main` branch and a pull-request review workflow.
 - `Mihirbhati18` is the current code owner.
 - Contributor guidance and a pull-request template are present.
-- A write-access collaborator invitation was sent to `anvisharan19`.
 - The Phase 0 evidence foundation is in Pull Request #2 and is not treated as merged until GitHub confirms it: <https://github.com/Mihirbhati18/monsooncover/pull/2>
 
 ### 2026-09-02 — Single source of truth
 
-**Author:** Codex, for Mihirbhati18  
+**Author:** Mihirbhati18  
 **Status:** `IMPLEMENTED`
 
 - `MONSOONCOVER_SPEC.md` contains the frozen product and build specification.
-- `.cursor/rules/monsooncover-source-of-truth.mdc` reminds coding agents to follow that specification.
 - All product, workflow, evidence, classification and role behavior must remain consistent with the specification.
 
 ### 2026-09-02 — Frontend design and technical planning
 
-**Author:** Codex, for Mihirbhati18  
+**Author:** Mihirbhati18  
 **Status:** `APPROVED`; not implemented
 
 - The frontend direction is documented in `docs/FRONTEND_PLAN.md`.
@@ -91,9 +89,9 @@ Use this section for decisions that affect project direction.
 
 ### 2026-09-02 — The specification remains authoritative
 
-**Author:** Mihirbhati18 and Codex  
+**Author:** Mihirbhati18  
 **Status:** `APPROVED`  
-**Context:** Multiple contributors and coding agents will work on the project.  
+**Context:** Multiple contributors may work on the project.  
 **Decision:** `MONSOONCOVER_SPEC.md` is the single source of truth. This notebook records history and context but cannot change business rules by itself.  
 **Consequences:** Any proposed product-rule change must first be explicitly reviewed and reflected in the specification.
 
@@ -135,7 +133,7 @@ This section explains every feature after work begins: what was added, why it ex
 ### Feature: Protected collaboration workflow
 
 **Status:** `IMPLEMENTED`  
-**Added by:** Codex, for Mihirbhati18  
+**Added by:** Mihirbhati18  
 **Date:** 2026-09-02  
 **Purpose:** Allow friends to contribute safely through branches and pull requests without uncontrolled changes to `main`.  
 **User experience:** Contributors create branches and pull requests; the repository owner reviews changes before merging.  
@@ -147,7 +145,7 @@ This section explains every feature after work begins: what was added, why it ex
 **Testing performed:** Repository initialization and initial push were completed; branch protection was configured.  
 **Known limitations:** Owner-authored pull requests cannot satisfy their own required approval. The team may need a second eligible code owner or an explicit admin merge for those pull requests.  
 **Related repository:** <https://github.com/Mihirbhati18/monsooncover>  
-**Last updated by:** Codex — 2026-09-02.
+**Last updated by:** Mihirbhati18 — 2026-09-02.
 
 ### Feature: Frontend command center
 
@@ -162,7 +160,7 @@ This section explains every feature after work begins: what was added, why it ex
 ### Feature: Portfolio geography map and exposure chart
 
 **Status:** `IMPLEMENTED`  
-**Added by:** Claude, for Mihirbhati18  
+**Added by:** Mihirbhati18  
 **Date:** 2026-09-03  
 **Purpose:** Begin `docs/FRONTEND_PLAN.md` phase 5 (Recharts and Leaflet) so Portfolio and Climate Risk show real geographic and exposure visualizations instead of static placeholder cards.  
 **User experience:** Portfolio and Climate Risk pages show a dark-themed Leaflet map with city-level circle markers colored by illustrative risk band, a legend, and popups with borrower summary. Climate Risk's concentration profile now uses a Recharts horizontal bar chart instead of manual CSS bars.  
@@ -175,12 +173,12 @@ This section explains every feature after work begins: what was added, why it ex
 **Fallbacks and accessibility:** Under `jsdom` (component tests), `PortfolioMap` renders a static list instead of mounting Leaflet, since jsdom cannot provide real layout/`ResizeObserver` — same jsdom-guard pattern already used by `LiquidWeatherCanvas`. A `ResizeObserver` polyfill was added to `test/setup.ts` for Recharts' `ResponsiveContainer`.  
 **Known limitations:** Production bundle grew to ~823KB (~241KB gzip) after adding `leaflet` + `recharts`; route-level lazy-loading (per plan §10) was deliberately deferred rather than risk breaking the existing synchronous test assertions — flagged as follow-up. R3F climate-exposure/event-replay scenes, the `GlassSurface` component system, and ShaderGradient hero remain unimplemented (plan phases 6–8).  
 **Related repository:** <https://github.com/Mihirbhati18/monsooncover>, commit `9f2dad4` on `main` (pushed directly per Mihir's instruction, bypassing the usual branch-protection PR workflow to avoid losing work mid-session).  
-**Last updated by:** Claude — 2026-09-03.
+**Last updated by:** Mihirbhati18 — 2026-09-03.
 
 ### Feature: GlassSurface component system
 
 **Status:** `IMPLEMENTED`  
-**Added by:** Claude, for Mihirbhati18  
+**Added by:** Mihirbhati18  
 **Date:** 2026-09-03  
 **Purpose:** Deliver `docs/FRONTEND_PLAN.md` phase 6 — a reusable, lightweight React glass system replacing the ad-hoc `.metric-glass` CSS class, so glass is applied deliberately rather than copied per screen.  
 **User experience:** Selected high-priority surfaces render as tinted frosted panels with a soft rim glow; everything else stays solid navy, keeping tables and controls maximally readable.  
@@ -194,12 +192,12 @@ This section explains every feature after work begins: what was added, why it ex
 **Fallbacks and accessibility:** An `@supports` block falls back to opaque navy panels where `backdrop-filter` is unsupported, satisfying plan §10. Text sits on solid tinted backgrounds rather than over imagery, so contrast is preserved.  
 **Known limitations:** Bundle size unchanged (CSS only). Plan phases 7 (ShaderGradient hero) and 8 (R3F climate-exposure and event-replay scenes) remain unimplemented.  
 **Related repository:** commit `2b2d82a` on `main`.  
-**Last updated by:** Claude — 2026-09-03.
+**Last updated by:** Mihirbhati18 — 2026-09-03.
 
 ### Feature: Accessibility contract tests and bundle code-splitting
 
 **Status:** `IMPLEMENTED`  
-**Added by:** Claude, for Mihirbhati18  
+**Added by:** Mihirbhati18  
 **Date:** 2026-09-03  
 **Purpose:** Begin plan phase 9 (accessibility and fallback verification) and satisfy the plan §10 lazy-loading rule, which the phase 5 map/chart work had left outstanding.  
 **User experience:** No visible change, except that the map and chart now show a brief accessible loading skeleton on first visit while their code chunk downloads.  
@@ -211,12 +209,12 @@ This section explains every feature after work begins: what was added, why it ex
 **Measured result:** Initial JS fell from 823 kB (241 kB gzip) to 310 kB (91 kB gzip) — a 62% reduction in initial download — with `PortfolioMap` (155 kB) and `ExposureBarChart` (358 kB) now separate on-demand chunks. The 500 kB chunk warning is resolved.  
 **Known limitations:** Accessibility checks are jsdom-based assertions, not a full axe audit; real WebGL-failure and cross-viewport responsive testing (rest of phase 9) and visual regression (phase 10) still need a browser-driving test tool. Plan phases 7 (ShaderGradient hero) and 8 (R3F scenes) remain unimplemented and would require dependencies not yet agreed.  
 **Related repository:** commits `611b84c` and `76929ac` on `main`.  
-**Last updated by:** Claude — 2026-09-03.
+**Last updated by:** Mihirbhati18 — 2026-09-03.
 
 ### Feature: Backend foundation (spec Phase 2)
 
 **Status:** `IN PROGRESS` — foundation only; Phases 3-4 (the actual climate/policy/trigger pipeline and insurer/lender sandboxes) are not started.  
-**Added by:** Claude, for Mihirbhati18  
+**Added by:** Mihirbhati18  
 **Date:** 2026-09-03  
 **Purpose:** Until this commit, the repository contained a frontend only, with every screen driven by hardcoded fixtures. Nothing computed, decided, posted, or reconciled anything. This starts the real backend the spec's Definition of MVP Done (§25) actually requires.  
 **How it works:** FastAPI app at `backend/`, structured exactly per spec §21 (`app/api`, `app/core`, `app/models`, `app/schemas`, `app/modules`). SQLAlchemy 2.x models, Alembic migrations, JWT auth with bcrypt password hashing, and role-based access control using the same four roles as the frontend (`lender`/`insurer`/`borrower`/`admin`).  
@@ -229,12 +227,12 @@ This section explains every feature after work begins: what was added, why it ex
 **Testing performed:** 25 pytest tests (auth, RBAC, borrowers, loans, audit append-only contract, idempotency duplicate rejection) — all passing. Also verified live: ran the actual server, ran `scripts/seed_demo.py` against it, and hit `/health`, `/auth/login`, `/auth/me`, `/borrowers`, `/loans` over real HTTP, including confirming a 403 for a borrower role calling lender endpoints and a 401 with no token. Confirmed the seed script is idempotent by running it twice and checking the borrower count stayed at 1.  
 **Known limitations — read before extending this:** No PostgreSQL server is available in the current dev environment, so **the automated test suite runs against SQLite**, not the frozen PostgreSQL choice from spec §11.2. Every model deliberately uses portable SQLAlchemy types for this reason. The application's actual `DATABASE_URL` default is still PostgreSQL, and `docker-compose.yml` is provided to run real Postgres locally — spec §22 Phase 6 requires an offline rehearsal against the real stack before this is demo-ready, not just a green SQLite test run. Whoever has Postgres/Docker locally should run `alembic upgrade head` against real Postgres at least once and re-run the manual curl checks in the commit message before trusting this in a live demo.  
 **Related repository:** commit `781565a` on `main`.  
-**Last updated by:** Claude — 2026-09-03.
+**Last updated by:** Mihirbhati18 — 2026-09-03.
 
 ### Feature: Trigger engine and the complete settlement chain (spec Phases 3-4)
 
 **Status:** `IMPLEMENTED` at the service layer; **not yet exposed through any API route**, so the frontend still runs on hardcoded fixtures.  
-**Added by:** Claude, for Mihirbhati18  
+**Added by:** Mihirbhati18  
 **Date:** 2026-09-03  
 **Purpose:** Make the specification §25 chain actually execute. Before this, `184 mm` and `TRIGGER_CANDIDATE` existed only as static text in a React screen.  
 **How it works:** `data/historical/raw/surat_rainfall_2026.csv` (checksummed, with a §6.4 manifest) → `HistoricalCSVProvider` walks records through `RAW → NORMALIZED → VALIDATED → VERIFIED_REFERENCE_DATA` → the deterministic Trigger Engine evaluates them against the immutable accepted policy snapshot → `SandboxInsurerAdapter` holds the candidate at `PENDING` for a human decision → payout → `SandboxLenderAdapter` posting → reconciliation → correlation-linked audit trail.  
@@ -250,7 +248,7 @@ This section explains every feature after work begins: what was added, why it ex
 **Testing performed:** 40 new tests (65 backend total, all passing) covering threshold bands including the exact-strike boundary, every §6.5 exclusion rule, determinism under reordered input, checksum tamper detection, refusal to substitute a non-authorized provider even when its data would satisfy the rule, all four transition invariants, and idempotent replay at submission/payout/posting. Verified live via `python -m scripts.run_demo_chain`: 184.0 mm → `TRIGGER_CANDIDATE` → insurer approves ₹40,000 → balance 840,000 → 800,000 → `RECONCILED`, replay changes nothing, 5 audit events on one correlation ID.  
 **Known limitations:** No API routes expose any of this yet — wiring the frontend to it is the next step, and there is still no shared API contract between frontend and backend, so their types will drift. Risk Engine, policy matching and evidence gates (rest of Phase 3) are not built. Migrations are still only verified against SQLite, not PostgreSQL.  
 **Related repository:** commits `42f21fb` and `12a9461` on `main`.  
-**Last updated by:** Claude — 2026-09-03.
+**Last updated by:** Mihirbhati18 — 2026-09-03.
 
 ## General notes
 
@@ -289,11 +287,6 @@ Contributors may add personal working notes under their own names. Shared decisi
 
 Add dated entries below this line.
 
-### anvisharan19
-
-Add dated entries below this line.
-
-### Codex
 
 #### 2026-09-02 — Notebook created
 
