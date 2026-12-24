@@ -90,3 +90,24 @@ jobs:
       - run: npm run typecheck
       - run: npm run test
       - run: npm run build
+
+  docker:
+    name: Docker demo
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: docker build -t monsooncover .
+      - run: docker run -d --name demo -e PUBLIC_DEMO=true -p 8080:8000 monsooncover
+      - name: Wait for the server
+        run: curl --retry 30 --retry-delay 1 --retry-all-errors -sf http://localhost:8080/health
+      - name: Walk through the whole demo
+        working-directory: backend
+        run: |
+          pip install httpx==0.28.1
+          python -m scripts.smoke_demo http://localhost:8080
+      - if: failure()
+        run: docker logs demo

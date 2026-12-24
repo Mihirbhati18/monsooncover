@@ -3,6 +3,16 @@
 # also runs directly against a locally installed PostgreSQL — see
 # backend/README.md.
 services:
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://monsooncover:monsooncover@postgres:5432/monsooncover
+    ports:
+      - "8080:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
   postgres:
     image: postgres:16-alpine
     environment:
