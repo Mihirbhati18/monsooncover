@@ -13,7 +13,7 @@ evaluation key and the same trace, so a reviewer can re-run it and compare.
 import hashlib
 import json
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 
 from app.models.climate import ClimateObservation, QualityStatus
@@ -22,7 +22,17 @@ from app.models.trigger import TriggerOutcome
 EVALUATION_VERSION = "trigger-engine-v1"
 
 
-class TriggerRuleError(ValueError):
+class ManualReviewRequired(ValueError):
+    """The engine cannot give a defensible answer, so a person must decide."""
+
+
+class ObservationDataError(ManualReviewRequired):
+    """Observations are missing or conflicting. Per §6.5 this must create a
+    manual-review item; treating a missing day as a dry day would turn a
+    failed sensor into a refused payout."""
+
+
+class TriggerRuleError(ManualReviewRequired):
     """The policy snapshot's rule is unusable. Per §6.5 this must surface as
     an exception for manual review, never a silent NO_TRIGGER."""
 
@@ -67,6 +77,12 @@ def _validate_rule(rule: dict) -> None:
     if rule["aggregation"] != "SUM":
         raise TriggerRuleError(f"Unsupported aggregation '{rule['aggregation']}'; this engine version implements SUM only.")
 
+    if rule.get("observation_frequency") not in (None, "DAILY"):
+        raise TriggerRuleError(
+            f"Unsupported observation_frequency '{rule['observation_frequency']}'; "
+            "this engine version implements DAILY only."
+        )
+
     if Decimal(str(rule["near_trigger_threshold"])) > Decimal(str(rule["strike_threshold"])):
         raise TriggerRuleError("near_trigger_threshold must not exceed strike_threshold.")
 
@@ -85,6 +101,29 @@ def aggregation_window(rule: dict) -> tuple[str, str]:
         rule.get("event_window_start_local") or rule["risk_period_start_local"],
         rule.get("event_window_end_local") or rule["risk_period_end_local"],
     )
+
+
+def _missing_days(eligible: list[ClimateObservation], window_start: str, window_end: str) -> list[str]:
+    """Calendar days in the window with no eligible observation. Raises if a
+    day has more than one, because summing both would double-count rain."""
+
+    counts: dict[str, int] = {}
+    for observation in eligible:
+        counts[observation.policy_local_date] = counts.get(observation.policy_local_date, 0) + 1
+
+    duplicated = sorted(day for day, count in counts.items() if count > 1)
+    if duplicated:
+        raise ObservationDataError(
+            f"More than one eligible daily observation for {', '.join(duplicated)}; manual review required (§6.5)."
+        )
+
+    day, end = date.fromisoformat(window_start), date.fromisoformat(window_end)
+    missing = []
+    while day <= end:
+        if day.isoformat() not in counts:
+            missing.append(day.isoformat())
+        day += timedelta(days=1)
+    return missing
 
 
 def _is_eligible(observation: ClimateObservation, rule: dict) -> tuple[bool, str]:
@@ -140,7 +179,11 @@ def evaluate(
     """Evaluates one policy snapshot against candidate observations.
 
     Raises TriggerRuleError if the rule itself is unusable (§6.5: invalid
-    configuration becomes a manual-review exception, not a silent pass)."""
+    configuration becomes a manual-review exception, not a silent pass).
+
+    When the rule sets observation_frequency to DAILY, also raises
+    ObservationDataError if missing days leave the outcome uncertain or a
+    day is reported twice."""
 
     _validate_rule(trigger_rule)
     evaluated_at_utc = evaluated_at_utc or datetime.now(timezone.utc)
@@ -193,6 +236,28 @@ def evaluate(
             "value": f"{total} {unit}",
         }
     )
+
+    if trigger_rule.get("observation_frequency") == "DAILY":
+        missing = _missing_days(eligible, window_start, window_end)
+        # Rain is never negative, so days that are missing cannot undo a
+        # strike already reached. Below it, they could hide one.
+        if missing and total < strike:
+            raise ObservationDataError(
+                f"{len(missing)} day(s) between {window_start} and {window_end} have no eligible observation "
+                f"(first: {missing[0]}) and the known total {total} {unit} is below the {strike} {unit} strike, "
+                "so the outcome is uncertain; manual review required (§6.5)."
+            )
+        steps.append(
+            {
+                "step": "completeness_checked",
+                "description": (
+                    f"{len(missing)} day(s) missing, but the known total already reaches the strike."
+                    if missing
+                    else "Every day in the window has exactly one eligible observation."
+                ),
+                "value": {"missing_days": missing},
+            }
+        )
 
     if total >= strike:
         outcome = TriggerOutcome.TRIGGER_CANDIDATE
