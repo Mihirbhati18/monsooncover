@@ -1,0 +1,18 @@
+{
+  "dataset_code": "DS-IMD-SURAT",
+  "classification": "DERIVED",
+  "classification_note": "Gridded from rain-gauge records by IMD.",
+  "source_organization": "India Meteorological Department, Pune",
+  "source_uri_or_document": "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html",
+  "original_filename": "imd_surat_2000_2024.csv",
+  "accessed_at_utc": "2026-12-24T19:22:57Z",
+  "geographic_coverage": "IMD 0.25 degree cell 21.25N 72.75E, nearest to Surat",
+  "temporal_coverage": "2000 to 2024, 06-01 to 10-31 each year",
+  "parameter_definitions": {
+    "precipitation": "Rain in the 24 hours to 8:30 am IST on the stated date, millimetres"
+  },
+  "original_sha256": "b22880cb6b786578d2d1926a6613622c2cc85a3e50c200b61affd3b80e1ebd36",
+  "transformation_version": "historical-csv-v1",
+  "known_gaps_or_caveats": "0 day(s) missing at source.",
+  "license_notes": "Not redistributed here. IMD requires permission for commercial reproduction. Cite Pai et al. (2014), MAUSAM 65(1)."
+}

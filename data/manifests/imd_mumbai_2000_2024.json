@@ -1,0 +1,18 @@
+{
+  "dataset_code": "DS-IMD-MUMBAI",
+  "classification": "DERIVED",
+  "classification_note": "Gridded from rain-gauge records by IMD.",
+  "source_organization": "India Meteorological Department, Pune",
+  "source_uri_or_document": "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html",
+  "original_filename": "imd_mumbai_2000_2024.csv",
+  "accessed_at_utc": "2026-12-24T19:22:57Z",
+  "geographic_coverage": "IMD 0.25 degree cell 19.00N 73.00E, nearest to Mumbai",
+  "temporal_coverage": "2000 to 2024, 06-01 to 10-31 each year",
+  "parameter_definitions": {
+    "precipitation": "Rain in the 24 hours to 8:30 am IST on the stated date, millimetres"
+  },
+  "original_sha256": "762580155644d33d56cca06567b9c7783a0d65e2d08fd6960f247327bf4962da",
+  "transformation_version": "historical-csv-v1",
+  "known_gaps_or_caveats": "0 day(s) missing at source.",
+  "license_notes": "Not redistributed here. IMD requires permission for commercial reproduction. Cite Pai et al. (2014), MAUSAM 65(1)."
+}
