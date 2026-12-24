@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.models.user import Role, User
 from app.modules.auth.deps import require_role
+from app.modules.demo.router import refuse_on_public_demo
 from app.modules.borrowers import service
 from app.schemas.borrower import BorrowerCreate, BorrowerRead
 
@@ -26,7 +27,7 @@ def get_borrower(borrower_id: str, db: Session = Depends(get_db), _current_user:
     return borrower
 
 
-@router.post("", response_model=BorrowerRead, status_code=status.HTTP_201_CREATED)
+@router.post("", dependencies=[Depends(refuse_on_public_demo)], response_model=BorrowerRead, status_code=status.HTTP_201_CREATED)
 def create_borrower(
     data: BorrowerCreate, db: Session = Depends(get_db), current_user: User = Depends(WRITERS)
 ):

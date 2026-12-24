@@ -16,6 +16,13 @@ _insurer_adapter = SandboxInsurerAdapter()
 _lender_adapter = SandboxLenderAdapter()
 
 
+def reset_sandboxes() -> None:
+    """Clears both sandboxes in place, for restarting the public demo."""
+
+    _insurer_adapter.__init__()
+    _lender_adapter.__init__()
+
+
 def get_insurer_adapter() -> SandboxInsurerAdapter:
     return _insurer_adapter
 

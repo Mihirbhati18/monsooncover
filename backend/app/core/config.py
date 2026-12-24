@@ -20,6 +20,11 @@ class Settings(BaseSettings):
     jwt_algorithm: str = "HS256"
     access_token_expire_minutes: int = 30
 
+    # Set for the shared live demo: allows restarting it, blocks new records.
+    public_demo: bool = False
+    # Folder of the built frontend, when this server should host it too.
+    frontend_dist: Path | None = None
+
     cors_origins: list[str] = ["http://localhost:5173", "http://localhost:5183"]
 
 
