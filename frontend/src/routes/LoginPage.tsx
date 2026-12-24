@@ -5,8 +5,9 @@ import { useAuth } from '../features/auth/useAuth'
 import { LiquidWeatherCanvas } from '../visuals/LiquidWeatherCanvas'
 import { MonsoonMark } from '../visuals/MonsoonMark'
 
-// Demo credentials are printed by backend/scripts/seed_demo.py. These are
-// sandbox accounts in a synthetic environment, not real credentials.
+// Sandbox accounts created by backend/scripts/seed_demo.py for a synthetic
+// environment. The password is public on purpose.
+const DEMO_PASSWORD = 'demo-pass-123'
 const DEMO_ACCOUNTS = [
   { role: 'Lender operations', email: 'lender@demo.monsooncover.local' },
   { role: 'Insurer sandbox', email: 'insurer@demo.monsooncover.local' },
@@ -20,12 +21,16 @@ export function LoginPage() {
   const [error, setError] = useState<string | null>(null)
   const [submitting, setSubmitting] = useState(false)
 
-  async function handleSubmit(event: FormEvent) {
+  function handleSubmit(event: FormEvent) {
     event.preventDefault()
+    void attemptSignIn(email.trim(), password)
+  }
+
+  async function attemptSignIn(withEmail: string, withPassword: string) {
     setError(null)
     setSubmitting(true)
     try {
-      await signIn(email.trim(), password)
+      await signIn(withEmail, withPassword)
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : 'Sign-in failed')
     } finally {
@@ -106,7 +111,7 @@ export function LoginPage() {
 
           <div className="mt-7 rounded-xl border border-white/8 bg-deep/45 p-4">
             <p className="text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-slate-500">
-              Demo accounts
+              Try it with one click
             </p>
             <ul className="mt-3 space-y-2">
               {DEMO_ACCOUNTS.map((account) => (
@@ -114,7 +119,9 @@ export function LoginPage() {
                   <span className="text-slate-400">{account.role}</span>
                   <button
                     type="button"
-                    onClick={() => setEmail(account.email)}
+                    onClick={() => void attemptSignIn(account.email, DEMO_PASSWORD)}
+                    disabled={submitting}
+                    aria-label={`Sign in as ${account.email}`}
                     className="font-mono text-[0.68rem] text-cyan hover:underline"
                   >
                     {account.email}
@@ -122,9 +129,9 @@ export function LoginPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-[0.65rem] leading-5 text-slate-600">
-              Synthetic sandbox accounts created by the demo seed script. Shared password is
-              printed in the backend README.
+            <p className="mt-3 text-xs leading-5 text-slate-400">
+              Made-up accounts with no real data. The demo is shared, so other visitors can see
+              what you do.
             </p>
           </div>
         </section>

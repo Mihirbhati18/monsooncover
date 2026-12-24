@@ -105,6 +105,10 @@ export async function login(email: string, password: string): Promise<string> {
 }
 
 export const api = {
+  getDemoStatus: () => request<{ public_demo: boolean }>('/api/v1/demo'),
+
+  restartDemo: () => request<void>('/api/v1/demo/restart', { method: 'POST' }),
+
   getCurrentUser: () => request<CurrentUser>('/api/v1/auth/me'),
 
   listBorrowers: () => request<Borrower[]>('/api/v1/borrowers'),

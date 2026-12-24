@@ -18,6 +18,7 @@ from app.models.policy import PolicyVersion
 from app.models.user import Role, User
 from app.modules.audit.service import record_audit_event
 from app.modules.auth.deps import require_role
+from app.modules.demo.router import refuse_on_public_demo
 from app.modules.evidence.gate import evaluate_activation_gate
 from app.schemas.evidence import ActivationGateRead, EvidenceRecordCreate, EvidenceRecordRead
 
@@ -39,7 +40,7 @@ def list_evidence(
     return list(db.scalars(query))
 
 
-@router.post("", response_model=EvidenceRecordRead, status_code=201)
+@router.post("", dependencies=[Depends(refuse_on_public_demo)], response_model=EvidenceRecordRead, status_code=201)
 def register_evidence(
     payload: EvidenceRecordCreate,
     db: Session = Depends(get_db),
