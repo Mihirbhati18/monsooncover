@@ -1,0 +1,2220 @@
+{
+  "config": {
+    "calibration_years": [
+      2000,
+      2012
+    ],
+    "test_years": [
+      2013,
+      2025
+    ],
+    "window_days": 2,
+    "return_period_years": 5,
+    "near_trigger_fraction": "0.8",
+    "match_tolerance_days": 1
+  },
+  "test": {
+    "seasons": 65,
+    "floods": 10,
+    "floods_caught": 5,
+    "seasons_paid": 22,
+    "payouts_without_listed_flood": 14,
+    "windows_needing_review": 0
+  },
+  "calibration": {
+    "seasons": 65,
+    "floods": 4,
+    "floods_caught": 1,
+    "seasons_paid": 15,
+    "payouts_without_listed_flood": 13,
+    "windows_needing_review": 0
+  },
+  "cities": [
+    {
+      "city": "Surat",
+      "strike_mm": "226.9",
+      "seasons": [
+        {
+          "city": "Surat",
+          "year": 2000,
+          "period": "calibration",
+          "peak_mm": "74.0",
+          "peak_window": [
+            "2000-07-13",
+            "2000-07-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2001,
+          "period": "calibration",
+          "peak_mm": "200.3",
+          "peak_window": [
+            "2001-06-15",
+            "2001-06-16"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2002,
+          "period": "calibration",
+          "peak_mm": "232.1",
+          "peak_window": [
+            "2002-06-27",
+            "2002-06-28"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2002-06-27",
+            "2002-06-28"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2003,
+          "period": "calibration",
+          "peak_mm": "106.5",
+          "peak_window": [
+            "2003-06-18",
+            "2003-06-19"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2004,
+          "period": "calibration",
+          "peak_mm": "153.8",
+          "peak_window": [
+            "2004-08-02",
+            "2004-08-03"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2005,
+          "period": "calibration",
+          "peak_mm": "182.5",
+          "peak_window": [
+            "2005-06-27",
+            "2005-06-28"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2006,
+          "period": "calibration",
+          "peak_mm": "176.4",
+          "peak_window": [
+            "2006-07-05",
+            "2006-07-06"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "SURAT-2006"
+          ]
+        },
+        {
+          "city": "Surat",
+          "year": 2007,
+          "period": "calibration",
+          "peak_mm": "371.2",
+          "peak_window": [
+            "2007-07-01",
+            "2007-07-02"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2007-07-01",
+            "2007-07-02"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2008,
+          "period": "calibration",
+          "peak_mm": "325.5",
+          "peak_window": [
+            "2008-06-30",
+            "2008-07-01"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2008-06-30",
+            "2008-07-01"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2009,
+          "period": "calibration",
+          "peak_mm": "219.1",
+          "peak_window": [
+            "2009-07-22",
+            "2009-07-23"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2010,
+          "period": "calibration",
+          "peak_mm": "159.2",
+          "peak_window": [
+            "2010-07-31",
+            "2010-08-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2011,
+          "period": "calibration",
+          "peak_mm": "86.3",
+          "peak_window": [
+            "2011-08-27",
+            "2011-08-28"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2012,
+          "period": "calibration",
+          "peak_mm": "75.9",
+          "peak_window": [
+            "2012-09-04",
+            "2012-09-05"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2013,
+          "period": "test",
+          "peak_mm": "360.5",
+          "peak_window": [
+            "2013-09-24",
+            "2013-09-25"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2013-09-24",
+            "2013-09-25"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "SURAT-2013"
+          ]
+        },
+        {
+          "city": "Surat",
+          "year": 2014,
+          "period": "test",
+          "peak_mm": "119.8",
+          "peak_window": [
+            "2014-08-31",
+            "2014-09-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2015,
+          "period": "test",
+          "peak_mm": "418.5",
+          "peak_window": [
+            "2015-09-19",
+            "2015-09-20"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2015-09-18",
+            "2015-09-19"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2016,
+          "period": "test",
+          "peak_mm": "199.6",
+          "peak_window": [
+            "2016-07-31",
+            "2016-08-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2017,
+          "period": "test",
+          "peak_mm": "193.9",
+          "peak_window": [
+            "2017-08-29",
+            "2017-08-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2018,
+          "period": "test",
+          "peak_mm": "110.0",
+          "peak_window": [
+            "2018-08-16",
+            "2018-08-17"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2019,
+          "period": "test",
+          "peak_mm": "116.9",
+          "peak_window": [
+            "2019-08-03",
+            "2019-08-04"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2020,
+          "period": "test",
+          "peak_mm": "131.3",
+          "peak_window": [
+            "2020-07-05",
+            "2020-07-06"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2021,
+          "period": "test",
+          "peak_mm": "217.1",
+          "peak_window": [
+            "2021-09-28",
+            "2021-09-29"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2022,
+          "period": "test",
+          "peak_mm": "171.9",
+          "peak_window": [
+            "2022-09-14",
+            "2022-09-15"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2023,
+          "period": "test",
+          "peak_mm": "219.4",
+          "peak_window": [
+            "2023-07-19",
+            "2023-07-20"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2024,
+          "period": "test",
+          "peak_mm": "108.8",
+          "peak_window": [
+            "2024-07-23",
+            "2024-07-24"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Surat",
+          "year": 2025,
+          "period": "test",
+          "peak_mm": "84.7",
+          "peak_window": [
+            "2025-06-16",
+            "2025-06-17"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        }
+      ],
+      "events": [
+        {
+          "event_id": "SURAT-2006",
+          "city": "Surat",
+          "period": "calibration",
+          "main_cause": "DAM_RELEASE",
+          "event_peak_mm": "48.1",
+          "strike_mm": "226.9",
+          "caught": false,
+          "season_paid": false
+        },
+        {
+          "event_id": "SURAT-2013",
+          "city": "Surat",
+          "period": "test",
+          "main_cause": "DAM_RELEASE",
+          "event_peak_mm": "360.5",
+          "strike_mm": "226.9",
+          "caught": true,
+          "season_paid": true
+        }
+      ]
+    },
+    {
+      "city": "Mumbai",
+      "strike_mm": "202.8",
+      "seasons": [
+        {
+          "city": "Mumbai",
+          "year": 2000,
+          "period": "calibration",
+          "peak_mm": "168.4",
+          "peak_window": [
+            "2000-06-08",
+            "2000-06-09"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2001,
+          "period": "calibration",
+          "peak_mm": "151.5",
+          "peak_window": [
+            "2001-07-08",
+            "2001-07-09"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2002,
+          "period": "calibration",
+          "peak_mm": "126.6",
+          "peak_window": [
+            "2002-06-26",
+            "2002-06-27"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2003,
+          "period": "calibration",
+          "peak_mm": "130.4",
+          "peak_window": [
+            "2003-07-24",
+            "2003-07-25"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2004,
+          "period": "calibration",
+          "peak_mm": "179.7",
+          "peak_window": [
+            "2004-08-01",
+            "2004-08-02"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2005,
+          "period": "calibration",
+          "peak_mm": "214.8",
+          "peak_window": [
+            "2005-06-28",
+            "2005-06-29"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2005-06-28",
+            "2005-06-29"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "MUMBAI-2005"
+          ]
+        },
+        {
+          "city": "Mumbai",
+          "year": 2006,
+          "period": "calibration",
+          "peak_mm": "184.8",
+          "peak_window": [
+            "2006-07-28",
+            "2006-07-29"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2007,
+          "period": "calibration",
+          "peak_mm": "152.4",
+          "peak_window": [
+            "2007-06-30",
+            "2007-07-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2008,
+          "period": "calibration",
+          "peak_mm": "158.4",
+          "peak_window": [
+            "2008-06-07",
+            "2008-06-08"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2009,
+          "period": "calibration",
+          "peak_mm": "119.8",
+          "peak_window": [
+            "2009-07-14",
+            "2009-07-15"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2010,
+          "period": "calibration",
+          "peak_mm": "221.3",
+          "peak_window": [
+            "2010-06-14",
+            "2010-06-15"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2010-06-14",
+            "2010-06-15"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2011,
+          "period": "calibration",
+          "peak_mm": "278.9",
+          "peak_window": [
+            "2011-06-09",
+            "2011-06-10"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2011-06-09",
+            "2011-06-10"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2012,
+          "period": "calibration",
+          "peak_mm": "91.0",
+          "peak_window": [
+            "2012-09-04",
+            "2012-09-05"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2013,
+          "period": "test",
+          "peak_mm": "193.5",
+          "peak_window": [
+            "2013-06-15",
+            "2013-06-16"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2014,
+          "period": "test",
+          "peak_mm": "228.5",
+          "peak_window": [
+            "2014-08-31",
+            "2014-09-01"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2014-08-31",
+            "2014-09-01"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2015,
+          "period": "test",
+          "peak_mm": "147.6",
+          "peak_window": [
+            "2015-06-14",
+            "2015-06-15"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2016,
+          "period": "test",
+          "peak_mm": "325.9",
+          "peak_window": [
+            "2016-09-21",
+            "2016-09-22"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2016-09-16",
+            "2016-09-17"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2017,
+          "period": "test",
+          "peak_mm": "353.2",
+          "peak_window": [
+            "2017-09-19",
+            "2017-09-20"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2017-08-28",
+            "2017-08-29"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "MUMBAI-2017"
+          ]
+        },
+        {
+          "city": "Mumbai",
+          "year": 2018,
+          "period": "test",
+          "peak_mm": "113.5",
+          "peak_window": [
+            "2018-06-24",
+            "2018-06-25"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2019,
+          "period": "test",
+          "peak_mm": "278.4",
+          "peak_window": [
+            "2019-08-03",
+            "2019-08-04"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2019-08-02",
+            "2019-08-03"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "MUMBAI-2019"
+          ]
+        },
+        {
+          "city": "Mumbai",
+          "year": 2020,
+          "period": "test",
+          "peak_mm": "428.6",
+          "peak_window": [
+            "2020-08-04",
+            "2020-08-05"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2020-07-03",
+            "2020-07-04"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2021,
+          "period": "test",
+          "peak_mm": "122.4",
+          "peak_window": [
+            "2021-07-13",
+            "2021-07-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2022,
+          "period": "test",
+          "peak_mm": "160.1",
+          "peak_window": [
+            "2022-07-13",
+            "2022-07-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2023,
+          "period": "test",
+          "peak_mm": "167.9",
+          "peak_window": [
+            "2023-07-06",
+            "2023-07-07"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2024,
+          "period": "test",
+          "peak_mm": "145.8",
+          "peak_window": [
+            "2024-09-25",
+            "2024-09-26"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Mumbai",
+          "year": 2025,
+          "period": "test",
+          "peak_mm": "186.2",
+          "peak_window": [
+            "2025-06-18",
+            "2025-06-19"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        }
+      ],
+      "events": [
+        {
+          "event_id": "MUMBAI-2005",
+          "city": "Mumbai",
+          "period": "calibration",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "129.0",
+          "strike_mm": "202.8",
+          "caught": false,
+          "season_paid": true
+        },
+        {
+          "event_id": "MUMBAI-2017",
+          "city": "Mumbai",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "282.4",
+          "strike_mm": "202.8",
+          "caught": true,
+          "season_paid": true
+        },
+        {
+          "event_id": "MUMBAI-2019",
+          "city": "Mumbai",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "86.8",
+          "strike_mm": "202.8",
+          "caught": false,
+          "season_paid": true
+        }
+      ]
+    },
+    {
+      "city": "Chennai",
+      "strike_mm": "147.6",
+      "seasons": [
+        {
+          "city": "Chennai",
+          "year": 2000,
+          "period": "calibration",
+          "peak_mm": "45.3",
+          "peak_window": [
+            "2000-11-28",
+            "2000-11-29"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2001,
+          "period": "calibration",
+          "peak_mm": "148.8",
+          "peak_window": [
+            "2001-10-15",
+            "2001-10-16"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2001-10-15",
+            "2001-10-16"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2002,
+          "period": "calibration",
+          "peak_mm": "73.7",
+          "peak_window": [
+            "2002-10-31",
+            "2002-11-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2003,
+          "period": "calibration",
+          "peak_mm": "69.1",
+          "peak_window": [
+            "2003-12-14",
+            "2003-12-15"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2004,
+          "period": "calibration",
+          "peak_mm": "130.7",
+          "peak_window": [
+            "2004-10-29",
+            "2004-10-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2005,
+          "period": "calibration",
+          "peak_mm": "145.8",
+          "peak_window": [
+            "2005-10-26",
+            "2005-10-27"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "CHENNAI-2005"
+          ]
+        },
+        {
+          "city": "Chennai",
+          "year": 2006,
+          "period": "calibration",
+          "peak_mm": "86.9",
+          "peak_window": [
+            "2006-10-27",
+            "2006-10-28"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2007,
+          "period": "calibration",
+          "peak_mm": "144.7",
+          "peak_window": [
+            "2007-10-28",
+            "2007-10-29"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2008,
+          "period": "calibration",
+          "peak_mm": "267.8",
+          "peak_window": [
+            "2008-11-26",
+            "2008-11-27"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2008-11-25",
+            "2008-11-26"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2009,
+          "period": "calibration",
+          "peak_mm": "90.2",
+          "peak_window": [
+            "2009-11-06",
+            "2009-11-07"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2010,
+          "period": "calibration",
+          "peak_mm": "115.5",
+          "peak_window": [
+            "2010-11-06",
+            "2010-11-07"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2011,
+          "period": "calibration",
+          "peak_mm": "104.4",
+          "peak_window": [
+            "2011-12-29",
+            "2011-12-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2012,
+          "period": "calibration",
+          "peak_mm": "154.8",
+          "peak_window": [
+            "2012-10-30",
+            "2012-10-31"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2012-10-30",
+            "2012-10-31"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2013,
+          "period": "test",
+          "peak_mm": "93.8",
+          "peak_window": [
+            "2013-10-20",
+            "2013-10-21"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2014,
+          "period": "test",
+          "peak_mm": "133.5",
+          "peak_window": [
+            "2014-12-29",
+            "2014-12-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2015,
+          "period": "test",
+          "peak_mm": "162.8",
+          "peak_window": [
+            "2015-11-15",
+            "2015-11-16"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2015-11-15",
+            "2015-11-16"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "CHENNAI-2015"
+          ]
+        },
+        {
+          "city": "Chennai",
+          "year": 2016,
+          "period": "test",
+          "peak_mm": "155.2",
+          "peak_window": [
+            "2016-12-12",
+            "2016-12-13"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2016-12-11",
+            "2016-12-12"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2017,
+          "period": "test",
+          "peak_mm": "102.1",
+          "peak_window": [
+            "2017-11-12",
+            "2017-11-13"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2018,
+          "period": "test",
+          "peak_mm": "146.3",
+          "peak_window": [
+            "2018-11-21",
+            "2018-11-22"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2019,
+          "period": "test",
+          "peak_mm": "74.2",
+          "peak_window": [
+            "2019-11-30",
+            "2019-12-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2020,
+          "period": "test",
+          "peak_mm": "141.1",
+          "peak_window": [
+            "2020-12-03",
+            "2020-12-04"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2021,
+          "period": "test",
+          "peak_mm": "179.4",
+          "peak_window": [
+            "2021-11-10",
+            "2021-11-11"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2021-11-10",
+            "2021-11-11"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "CHENNAI-2021"
+          ]
+        },
+        {
+          "city": "Chennai",
+          "year": 2022,
+          "period": "test",
+          "peak_mm": "162.0",
+          "peak_window": [
+            "2022-11-01",
+            "2022-11-02"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2022-11-01",
+            "2022-11-02"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2023,
+          "period": "test",
+          "peak_mm": "258.2",
+          "peak_window": [
+            "2023-12-03",
+            "2023-12-04"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2023-12-03",
+            "2023-12-04"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "CHENNAI-2023"
+          ]
+        },
+        {
+          "city": "Chennai",
+          "year": 2024,
+          "period": "test",
+          "peak_mm": "182.9",
+          "peak_window": [
+            "2024-11-29",
+            "2024-11-30"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2024-11-29",
+            "2024-11-30"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Chennai",
+          "year": 2025,
+          "period": "test",
+          "peak_mm": "98.6",
+          "peak_window": [
+            "2025-11-29",
+            "2025-11-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        }
+      ],
+      "events": [
+        {
+          "event_id": "CHENNAI-2005",
+          "city": "Chennai",
+          "period": "calibration",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "145.8",
+          "strike_mm": "147.6",
+          "caught": false,
+          "season_paid": false
+        },
+        {
+          "event_id": "CHENNAI-2015",
+          "city": "Chennai",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "106.7",
+          "strike_mm": "147.6",
+          "caught": false,
+          "season_paid": true
+        },
+        {
+          "event_id": "CHENNAI-2021",
+          "city": "Chennai",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "62.4",
+          "strike_mm": "147.6",
+          "caught": false,
+          "season_paid": true
+        },
+        {
+          "event_id": "CHENNAI-2023",
+          "city": "Chennai",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "258.2",
+          "strike_mm": "147.6",
+          "caught": true,
+          "season_paid": true
+        }
+      ]
+    },
+    {
+      "city": "Hyderabad",
+      "strike_mm": "88.6",
+      "seasons": [
+        {
+          "city": "Hyderabad",
+          "year": 2000,
+          "period": "calibration",
+          "peak_mm": "150.1",
+          "peak_window": [
+            "2000-08-23",
+            "2000-08-24"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2000-08-23",
+            "2000-08-24"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "HYDERABAD-2000"
+          ]
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2001,
+          "period": "calibration",
+          "peak_mm": "51.7",
+          "peak_window": [
+            "2001-09-26",
+            "2001-09-27"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2002,
+          "period": "calibration",
+          "peak_mm": "72.0",
+          "peak_window": [
+            "2002-08-23",
+            "2002-08-24"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2003,
+          "period": "calibration",
+          "peak_mm": "66.5",
+          "peak_window": [
+            "2003-08-22",
+            "2003-08-23"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2004,
+          "period": "calibration",
+          "peak_mm": "64.2",
+          "peak_window": [
+            "2004-09-05",
+            "2004-09-06"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2005,
+          "period": "calibration",
+          "peak_mm": "145.5",
+          "peak_window": [
+            "2005-09-20",
+            "2005-09-21"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2005-07-08",
+            "2005-07-09"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2006,
+          "period": "calibration",
+          "peak_mm": "85.5",
+          "peak_window": [
+            "2006-08-04",
+            "2006-08-05"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2007,
+          "period": "calibration",
+          "peak_mm": "72.8",
+          "peak_window": [
+            "2007-06-22",
+            "2007-06-23"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2008,
+          "period": "calibration",
+          "peak_mm": "89.4",
+          "peak_window": [
+            "2008-08-09",
+            "2008-08-10"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2008-08-09",
+            "2008-08-10"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2009,
+          "period": "calibration",
+          "peak_mm": "73.6",
+          "peak_window": [
+            "2009-09-29",
+            "2009-09-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2010,
+          "period": "calibration",
+          "peak_mm": "84.0",
+          "peak_window": [
+            "2010-07-02",
+            "2010-07-03"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2011,
+          "period": "calibration",
+          "peak_mm": "87.4",
+          "peak_window": [
+            "2011-07-13",
+            "2011-07-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2012,
+          "period": "calibration",
+          "peak_mm": "66.5",
+          "peak_window": [
+            "2012-10-01",
+            "2012-10-02"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2013,
+          "period": "test",
+          "peak_mm": "81.6",
+          "peak_window": [
+            "2013-07-31",
+            "2013-08-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2014,
+          "period": "test",
+          "peak_mm": "100.0",
+          "peak_window": [
+            "2014-10-25",
+            "2014-10-26"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2014-08-29",
+            "2014-08-30"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2015,
+          "period": "test",
+          "peak_mm": "45.8",
+          "peak_window": [
+            "2015-06-20",
+            "2015-06-21"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2016,
+          "period": "test",
+          "peak_mm": "66.1",
+          "peak_window": [
+            "2016-07-10",
+            "2016-07-11"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "HYDERABAD-2016"
+          ]
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2017,
+          "period": "test",
+          "peak_mm": "86.3",
+          "peak_window": [
+            "2017-08-19",
+            "2017-08-20"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2018,
+          "period": "test",
+          "peak_mm": "62.6",
+          "peak_window": [
+            "2018-08-15",
+            "2018-08-16"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2019,
+          "period": "test",
+          "peak_mm": "57.5",
+          "peak_window": [
+            "2019-08-02",
+            "2019-08-03"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2020,
+          "period": "test",
+          "peak_mm": "139.8",
+          "peak_window": [
+            "2020-10-12",
+            "2020-10-13"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2020-10-12",
+            "2020-10-13"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "HYDERABAD-2020"
+          ]
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2021,
+          "period": "test",
+          "peak_mm": "69.1",
+          "peak_window": [
+            "2021-07-21",
+            "2021-07-22"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2022,
+          "period": "test",
+          "peak_mm": "117.8",
+          "peak_window": [
+            "2022-07-08",
+            "2022-07-09"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2022-07-08",
+            "2022-07-09"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2023,
+          "period": "test",
+          "peak_mm": "162.1",
+          "peak_window": [
+            "2023-09-03",
+            "2023-09-04"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2023-07-19",
+            "2023-07-20"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2024,
+          "period": "test",
+          "peak_mm": "173.6",
+          "peak_window": [
+            "2024-08-31",
+            "2024-09-01"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2024-07-19",
+            "2024-07-20"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Hyderabad",
+          "year": 2025,
+          "period": "test",
+          "peak_mm": "128.8",
+          "peak_window": [
+            "2025-08-27",
+            "2025-08-28"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2025-08-26",
+            "2025-08-27"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        }
+      ],
+      "events": [
+        {
+          "event_id": "HYDERABAD-2000",
+          "city": "Hyderabad",
+          "period": "calibration",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "150.1",
+          "strike_mm": "88.6",
+          "caught": true,
+          "season_paid": true
+        },
+        {
+          "event_id": "HYDERABAD-2016",
+          "city": "Hyderabad",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "64.0",
+          "strike_mm": "88.6",
+          "caught": false,
+          "season_paid": false
+        },
+        {
+          "event_id": "HYDERABAD-2020",
+          "city": "Hyderabad",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "139.8",
+          "strike_mm": "88.6",
+          "caught": true,
+          "season_paid": true
+        }
+      ]
+    },
+    {
+      "city": "Kochi",
+      "strike_mm": "143.9",
+      "seasons": [
+        {
+          "city": "Kochi",
+          "year": 2000,
+          "period": "calibration",
+          "peak_mm": "88.9",
+          "peak_window": [
+            "2000-09-20",
+            "2000-09-21"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2001,
+          "period": "calibration",
+          "peak_mm": "102.3",
+          "peak_window": [
+            "2001-06-06",
+            "2001-06-07"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2002,
+          "period": "calibration",
+          "peak_mm": "112.6",
+          "peak_window": [
+            "2002-06-13",
+            "2002-06-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2003,
+          "period": "calibration",
+          "peak_mm": "108.4",
+          "peak_window": [
+            "2003-07-04",
+            "2003-07-05"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2004,
+          "period": "calibration",
+          "peak_mm": "103.2",
+          "peak_window": [
+            "2004-06-07",
+            "2004-06-08"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2005,
+          "period": "calibration",
+          "peak_mm": "105.9",
+          "peak_window": [
+            "2005-09-05",
+            "2005-09-06"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2006,
+          "period": "calibration",
+          "peak_mm": "143.8",
+          "peak_window": [
+            "2006-06-22",
+            "2006-06-23"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2007,
+          "period": "calibration",
+          "peak_mm": "162.5",
+          "peak_window": [
+            "2007-08-01",
+            "2007-08-02"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2007-08-01",
+            "2007-08-02"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2008,
+          "period": "calibration",
+          "peak_mm": "105.9",
+          "peak_window": [
+            "2008-08-12",
+            "2008-08-13"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2009,
+          "period": "calibration",
+          "peak_mm": "96.1",
+          "peak_window": [
+            "2009-06-30",
+            "2009-07-01"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2010,
+          "period": "calibration",
+          "peak_mm": "143.9",
+          "peak_window": [
+            "2010-06-11",
+            "2010-06-12"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2010-06-11",
+            "2010-06-12"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2011,
+          "period": "calibration",
+          "peak_mm": "181.3",
+          "peak_window": [
+            "2011-06-01",
+            "2011-06-02"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2011-06-01",
+            "2011-06-02"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2012,
+          "period": "calibration",
+          "peak_mm": "93.7",
+          "peak_window": [
+            "2012-06-13",
+            "2012-06-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2013,
+          "period": "test",
+          "peak_mm": "130.6",
+          "peak_window": [
+            "2013-08-04",
+            "2013-08-05"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2014,
+          "period": "test",
+          "peak_mm": "144.3",
+          "peak_window": [
+            "2014-09-02",
+            "2014-09-03"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2014-09-02",
+            "2014-09-03"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2015,
+          "period": "test",
+          "peak_mm": "72.7",
+          "peak_window": [
+            "2015-07-18",
+            "2015-07-19"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2016,
+          "period": "test",
+          "peak_mm": "77.7",
+          "peak_window": [
+            "2016-06-08",
+            "2016-06-09"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2017,
+          "period": "test",
+          "peak_mm": "119.7",
+          "peak_window": [
+            "2017-06-02",
+            "2017-06-03"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2018,
+          "period": "test",
+          "peak_mm": "196.2",
+          "peak_window": [
+            "2018-08-15",
+            "2018-08-16"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2018-08-15",
+            "2018-08-16"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "KOCHI-2018"
+          ]
+        },
+        {
+          "city": "Kochi",
+          "year": 2019,
+          "period": "test",
+          "peak_mm": "137.7",
+          "peak_window": [
+            "2019-08-13",
+            "2019-08-14"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": [
+            "KOCHI-2019"
+          ]
+        },
+        {
+          "city": "Kochi",
+          "year": 2020,
+          "period": "test",
+          "peak_mm": "94.6",
+          "peak_window": [
+            "2020-07-29",
+            "2020-07-30"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2021,
+          "period": "test",
+          "peak_mm": "129.1",
+          "peak_window": [
+            "2021-08-28",
+            "2021-08-29"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2022,
+          "period": "test",
+          "peak_mm": "209.5",
+          "peak_window": [
+            "2022-08-03",
+            "2022-08-04"
+          ],
+          "paid": true,
+          "payout_window": [
+            "2022-08-02",
+            "2022-08-03"
+          ],
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2023,
+          "period": "test",
+          "peak_mm": "126.1",
+          "peak_window": [
+            "2023-07-04",
+            "2023-07-05"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2024,
+          "period": "test",
+          "peak_mm": "139.1",
+          "peak_window": [
+            "2024-08-12",
+            "2024-08-13"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        },
+        {
+          "city": "Kochi",
+          "year": 2025,
+          "period": "test",
+          "peak_mm": "142.5",
+          "peak_window": [
+            "2025-06-14",
+            "2025-06-15"
+          ],
+          "paid": false,
+          "payout_window": null,
+          "windows_needing_review": 0,
+          "listed_floods": []
+        }
+      ],
+      "events": [
+        {
+          "event_id": "KOCHI-2018",
+          "city": "Kochi",
+          "period": "test",
+          "main_cause": "RAIN_AND_DAM",
+          "event_peak_mm": "196.2",
+          "strike_mm": "143.9",
+          "caught": true,
+          "season_paid": true
+        },
+        {
+          "event_id": "KOCHI-2019",
+          "city": "Kochi",
+          "period": "test",
+          "main_cause": "LOCAL_RAIN",
+          "event_peak_mm": "97.0",
+          "strike_mm": "143.9",
+          "caught": false,
+          "season_paid": false
+        }
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "return_period_years": 3,
+      "seasons": 65,
+      "floods": 10,
+      "floods_caught": 5,
+      "seasons_paid": 35,
+      "payouts_without_listed_flood": 26,
+      "windows_needing_review": 0
+    },
+    {
+      "return_period_years": 10,
+      "seasons": 65,
+      "floods": 10,
+      "floods_caught": 5,
+      "seasons_paid": 18,
+      "payouts_without_listed_flood": 10,
+      "windows_needing_review": 0
+    },
+    {
+      "window_days": 1,
+      "seasons": 65,
+      "floods": 10,
+      "floods_caught": 5,
+      "seasons_paid": 24,
+      "payouts_without_listed_flood": 16,
+      "windows_needing_review": 0
+    },
+    {
+      "window_days": 3,
+      "seasons": 65,
+      "floods": 10,
+      "floods_caught": 5,
+      "seasons_paid": 22,
+      "payouts_without_listed_flood": 14,
+      "windows_needing_review": 0
+    },
+    {
+      "window_days": 5,
+      "seasons": 65,
+      "floods": 10,
+      "floods_caught": 5,
+      "seasons_paid": 28,
+      "payouts_without_listed_flood": 19,
+      "windows_needing_review": 0
+    }
+  ]
+}
