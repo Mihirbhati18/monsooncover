@@ -20,6 +20,31 @@ DATA_ROOT = Path(__file__).resolve().parents[4] / "data"
 
 
 @dataclass(frozen=True)
+class RainfallSource:
+    key: str
+    first_year: int
+    last_year: int
+    csv_dir: Path
+
+    def dataset_name(self, city: str) -> str:
+        return f"{self.key}_{city.lower()}_{self.first_year}_{self.last_year}"
+
+    def csv_path(self, city: str) -> Path:
+        return self.csv_dir / f"{self.dataset_name(city)}.csv"
+
+    def manifest_path(self, city: str) -> Path:
+        return DATA_ROOT / "manifests" / f"{self.dataset_name(city)}.json"
+
+    def zone_id(self, city: str) -> str:
+        return f"{city.upper()}-{self.key.upper()}"
+
+
+ERA5 = RainfallSource("era5", 2000, 2025, DATA_ROOT / "historical" / "raw")
+# IMD rainfall is not redistributed, so its files live in a git-ignored folder.
+IMD = RainfallSource("imd", 2000, 2024, DATA_ROOT / "local")
+
+
+@dataclass(frozen=True)
 class FloodEvent:
     event_id: str
     city: str
@@ -34,12 +59,19 @@ class FloodEvent:
         return int(self.start_local[:4])
 
 
-def zone_id(city: str) -> str:
-    return f"{city.upper()}-ERA5"
-
-
 def load_config() -> dict:
     return json.loads((DATA_ROOT / "backtest" / "config.json").read_text(encoding="utf-8"))
+
+
+def load_gauge_settings() -> dict:
+    return json.loads((DATA_ROOT / "backtest" / "gauge_comparison.json").read_text(encoding="utf-8"))
+
+
+def comparison_config() -> dict:
+    """The main settings on the years both rainfall sources cover."""
+
+    years = load_gauge_settings()
+    return {**load_config(), "calibration_years": years["calibration_years"], "test_years": years["test_years"]}
 
 
 def load_events() -> list[FloodEvent]:
@@ -47,7 +79,7 @@ def load_events() -> list[FloodEvent]:
         return [FloodEvent(**row) for row in csv.DictReader(handle)]
 
 
-def season_rule(city: str, season: list[str], year: int, strike: Decimal, near_fraction: Decimal) -> dict:
+def season_rule(zone_id: str, season: list[str], year: int, strike: Decimal, near_fraction: Decimal) -> dict:
     return {
         "peril": "EXTREME_RAINFALL",
         "parameter": "precipitation",
@@ -55,7 +87,7 @@ def season_rule(city: str, season: list[str], year: int, strike: Decimal, near_f
         "aggregation": "SUM",
         "strike_threshold": str(strike),
         "near_trigger_threshold": str(strike * near_fraction),
-        "zone_id": zone_id(city),
+        "zone_id": zone_id,
         "risk_period_start_local": f"{year}-{season[0]}",
         "risk_period_end_local": f"{year}-{season[1]}",
         "policy_timezone": "Asia/Kolkata",
@@ -63,20 +95,23 @@ def season_rule(city: str, season: list[str], year: int, strike: Decimal, near_f
     }
 
 
-def load_observations(city: str, config: dict) -> dict[int, list[ClimateObservation]]:
+def load_observations(city: str, config: dict, source: RainfallSource = ERA5) -> dict[int, list[ClimateObservation]]:
     """One city's checksum-verified observations, grouped by year."""
 
     first, last = config["calibration_years"][0], config["test_years"][1]
-    name = f"era5_{city.lower()}_{first}_{last}"
     observations = ingest(
-        csv_path=DATA_ROOT / "historical" / "raw" / f"{name}.csv",
-        manifest_path=DATA_ROOT / "manifests" / f"{name}.json",
-        dataset_id=name,
-        trigger_rule=season_rule(city, config["cities"][city]["season"], first, Decimal("1"), Decimal("1")),
+        csv_path=source.csv_path(city),
+        manifest_path=source.manifest_path(city),
+        dataset_id=source.dataset_name(city),
+        trigger_rule=season_rule(
+            source.zone_id(city), config["cities"][city]["season"], first, Decimal("1"), Decimal("1")
+        ),
     )
     by_year: dict[int, list[ClimateObservation]] = {year: [] for year in range(first, last + 1)}
     for observation in observations:
-        by_year[int(observation.policy_local_date[:4])].append(observation)
+        year = int(observation.policy_local_date[:4])
+        if year in by_year:
+            by_year[year].append(observation)
     return by_year
 
 
@@ -111,12 +146,13 @@ def run_city(
     by_year: dict[int, list[ClimateObservation]],
 ) -> dict:
     settings = config["cities"][city]
+    zone_id = next(items[0].zone_id for items in by_year.values() if items)
     near_fraction = Decimal(config["near_trigger_fraction"])
 
     def scan(year: int, strike: Decimal) -> SeasonScan:
         return scan_season(
             snapshot_reference=f"BACKTEST-{city.upper()}-{year}",
-            trigger_rule=season_rule(city, settings["season"], year, strike, near_fraction),
+            trigger_rule=season_rule(zone_id, settings["season"], year, strike, near_fraction),
             observations=by_year[year],
             window_days=config["window_days"],
         )
