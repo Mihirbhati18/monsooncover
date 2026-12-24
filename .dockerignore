@@ -1,0 +1,14 @@
+.git
+.github
+.cursor
+docs
+**/.env
+**/.env.*
+**/__pycache__
+**/.pytest_cache
+**/*.db
+backend/.venv
+backend/tests
+frontend/node_modules
+frontend/dist
+data/local

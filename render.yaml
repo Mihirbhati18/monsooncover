@@ -1,0 +1,16 @@
+# Free live demo on Render: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: monsooncover-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: ENVIRONMENT
+        value: demo
+      - key: PUBLIC_DEMO
+        value: "true"
+      - key: JWT_SECRET_KEY
+        generateValue: true

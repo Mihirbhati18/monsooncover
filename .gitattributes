@@ -1,2 +1,3 @@
 # Checksummed datasets must keep their exact bytes on every platform.
 data/historical/raw/*.csv -text
+*.sh text eol=lf
