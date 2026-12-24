@@ -24,6 +24,7 @@ import type {
   PolicyEligibility,
   PolicySnapshot,
   PolicyVersion,
+  PricingCurve,
   ReconciliationRecord,
   RiskAssessment,
   TriggerEvaluation,
@@ -155,6 +156,9 @@ export const api = {
       method: 'POST',
       body: JSON.stringify(payload),
     }),
+
+  getPricingCurve: (params: { scope: string; sum_insured: string; loading: string }) =>
+    request<PricingCurve>(`/api/v1/pricing/curve?${new URLSearchParams(params)}`),
 
   listInsurerRequests: () => request<InsurerRequest[]>('/api/v1/settlement/insurer-requests'),
 

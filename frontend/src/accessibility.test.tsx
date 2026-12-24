@@ -31,6 +31,7 @@ const allRoutes = [
   '/portfolio/MC-BOR-001',
   '/climate-risk',
   '/policies',
+  '/pricing',
   '/events-triggers',
   '/reconciliation',
   '/evidence-audit',

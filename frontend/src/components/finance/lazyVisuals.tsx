@@ -2,15 +2,20 @@ import { lazy, Suspense } from 'react'
 import type { ComponentProps } from 'react'
 import type { ExposureBarChart } from './ExposureBarChart'
 import type { PortfolioMap } from './PortfolioMap'
+import type { PricingTradeoffChart } from './PricingTradeoffChart'
 
 // Leaflet and Recharts are the two heaviest dependencies in the bundle and are
-// used on two routes only, so they are split out per docs/FRONTEND_PLAN.md §10.
+// used on a few routes only, so they are split out per docs/FRONTEND_PLAN.md §10.
 const PortfolioMapImpl = lazy(() =>
   import('./PortfolioMap').then((module) => ({ default: module.PortfolioMap })),
 )
 
 const ExposureBarChartImpl = lazy(() =>
   import('./ExposureBarChart').then((module) => ({ default: module.ExposureBarChart })),
+)
+
+const PricingTradeoffChartImpl = lazy(() =>
+  import('./PricingTradeoffChart').then((module) => ({ default: module.PricingTradeoffChart })),
 )
 
 function VisualSkeleton({ label, className }: { label: string; className: string }) {
@@ -35,6 +40,14 @@ export function LazyExposureBarChart(props: ComponentProps<typeof ExposureBarCha
   return (
     <Suspense fallback={<VisualSkeleton label="Loading exposure chart" className="h-56" />}>
       <ExposureBarChartImpl {...props} />
+    </Suspense>
+  )
+}
+
+export function LazyPricingTradeoffChart(props: ComponentProps<typeof PricingTradeoffChart>) {
+  return (
+    <Suspense fallback={<VisualSkeleton label="Loading trade-off chart" className="h-64" />}>
+      <PricingTradeoffChartImpl {...props} />
     </Suspense>
   )
 }

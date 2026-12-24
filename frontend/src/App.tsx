@@ -13,6 +13,7 @@ import { LoginPage } from './routes/LoginPage'
 import { OverviewPage } from './routes/OverviewPage'
 import { PoliciesPage } from './routes/PoliciesPage'
 import { PortfolioPage } from './routes/PortfolioPage'
+import { PricingPage } from './routes/PricingPage'
 import { ReconciliationPage } from './routes/ReconciliationPage'
 
 function AuthenticatedRoutes() {
@@ -24,6 +25,7 @@ function AuthenticatedRoutes() {
         <Route path="portfolio/:borrowerId" element={<BorrowerDetailPage />} />
         <Route path="climate-risk" element={<ClimateRiskPage />} />
         <Route path="policies" element={<PoliciesPage />} />
+        <Route path="pricing" element={<PricingPage />} />
         <Route path="events-triggers" element={<EventsTriggersPage />} />
         <Route path="reconciliation" element={<ReconciliationPage />} />
         <Route path="evidence-audit" element={<EvidenceAuditPage />} />
