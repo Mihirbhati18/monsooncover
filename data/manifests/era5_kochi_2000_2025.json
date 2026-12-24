@@ -1,0 +1,18 @@
+{
+  "dataset_code": "DS-ERA5-KOCHI",
+  "classification": "DERIVED",
+  "classification_note": "Weather-model reanalysis, not a rain-gauge record.",
+  "source_organization": "ERA5 (ECMWF / Copernicus Climate Change Service), served by Open-Meteo",
+  "source_uri_or_document": "https://archive-api.open-meteo.com/v1/archive?latitude=9.9312&longitude=76.2673&start_date=2000-01-01&end_date=2025-12-31&daily=precipitation_sum&timezone=Asia%2FKolkata&models=era5",
+  "original_filename": "era5_kochi_2000_2025.csv",
+  "accessed_at_utc": "2026-12-24T19:11:38Z",
+  "geographic_coverage": "ERA5 grid cell 10.0N 76.5E, nearest to Kochi",
+  "temporal_coverage": "2000 to 2025, 06-01 to 10-31 each year (Asia/Kolkata dates)",
+  "parameter_definitions": {
+    "precipitation": "Daily accumulated precipitation, millimetres, local day boundary"
+  },
+  "original_sha256": "5785f7b39f89b0594206cc433616cd6eb816ec7c3b5dd86eec00298db7060aa3",
+  "transformation_version": "historical-csv-v1",
+  "known_gaps_or_caveats": "0 day(s) missing at source. ERA5 averages rain over a cell about 25 km wide and underestimates extreme rainfall.",
+  "license_notes": "Open-Meteo data, CC BY 4.0. Contains modified Copernicus Climate Change Service information."
+}

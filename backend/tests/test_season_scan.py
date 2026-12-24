@@ -86,7 +86,7 @@ class TestSeasonScan:
 
         assert result.first_trigger.window_start_local == "2026-08-12"
         assert result.first_trigger.observed_value == Decimal("170")
-        assert result.trigger_windows == 1
+        assert result.trigger_spans == [("2026-08-12", "2026-08-13")]
         assert result.windows_scanned == 30
 
     def test_rain_spread_across_the_season_does_not_add_up_to_a_trigger(self):

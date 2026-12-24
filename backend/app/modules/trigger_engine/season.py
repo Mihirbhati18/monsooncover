@@ -31,7 +31,8 @@ class SeasonScan:
     # The wettest window that could be evaluated, for near-miss analysis.
     peak: TriggerResult | None
     near_trigger_windows: int
-    trigger_windows: int
+    # Start and end dates of every window that reached the strike.
+    trigger_spans: list[tuple[str, str]]
     needs_review: list[ReviewWindow]
 
 
@@ -90,6 +91,6 @@ def scan_season(
         first_trigger=triggered[0] if triggered else None,
         peak=max(results, key=lambda result: result.observed_value, default=None),
         near_trigger_windows=sum(result.outcome is TriggerOutcome.NEAR_TRIGGER for result in results),
-        trigger_windows=len(triggered),
+        trigger_spans=[(result.window_start_local, result.window_end_local) for result in triggered],
         needs_review=needs_review,
     )
