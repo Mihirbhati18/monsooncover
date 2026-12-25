@@ -5,11 +5,13 @@
 
 Climate-risk infrastructure for MSME lending. Built for the Innovation Unbound Hackathon.
 
+**[Try the live demo](https://monsooncover-demo.onrender.com)**: click a demo account, no sign-up. It runs on a free host, so the first visit can take a minute to wake up.
+
+![Demo: rain crosses the threshold, the insurer decides, the payout is matched, and the pricing page shows the trade-off](./docs/images/demo.gif)
+
 Small businesses in India often take working-capital loans right before the monsoon, and a bad rainfall season can wipe out their ability to repay. MonsoonCover links a loan to a **parametric climate policy**: if a measured rainfall event crosses a contractual threshold, the platform raises a trigger, sends an evidence packet to the insurer for review, and reconciles the payout against the loan.
 
 The core idea is **evidence-gated**: nothing is auto-paid. Every number shown in the UI traces back to a registered dataset and a calculation trace, and every decision is recorded against the person who made it.
-
-![Pricing page: a slider sets the payout threshold and shows the estimated premium, floods caught and payouts with no listed flood](./docs/images/pricing.jpg)
 
 ## What it does
 
@@ -31,6 +33,8 @@ I ran the trigger engine on daily rainfall for five Indian cities, using two dat
 | Paid seasons with no listed flood | 13 | **6** |
 
 **What I learned:** the choice of rainfall data mattered more than tuning the rule. On 26 July 2005 a Mumbai gauge recorded 944 mm while the weather model shows 69.6 mm. Even with gauges, the trigger missed three floods. This gap between the index and the real loss is called **basis risk**, and it is the main problem with this kind of insurance. Ten floods is a small sample. Method, every miss and limits: [`docs/BACKTEST.md`](./docs/BACKTEST.md).
+
+![Pricing page: a slider sets the payout threshold and shows the estimated premium, floods caught and payouts with no listed flood](./docs/images/pricing.jpg)
 
 ## Tech stack
 
